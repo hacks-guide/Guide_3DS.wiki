@@ -103,7 +103,7 @@ System Transfers can only be performed once a week.
   + Your CFW 3DS = 3DS #1 = "Source System"
   + Your Stock 3DS = 3DS #2 = "Target System"
   + **Move DSiWare titles if prompted!**
-  + Do **NOT** delete the target system's SD card contents if prompted
+  + Do **NOT** delete the source system's SD card contents if prompted
   + Make sure neither device's battery dies during the transfer
 6. Go to [this link](http://en-americas-support.nintendo.com/app/answers/detail/a_id/227/) and follow Nintendo's official instructions for System Transferring from one system to another while keeping in mind what you just read
 
