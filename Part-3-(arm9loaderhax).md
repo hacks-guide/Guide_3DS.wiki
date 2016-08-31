@@ -25,6 +25,7 @@ During this process, we also setup programs such as the following:
 
 #### What you need
 
+* [`Nintendo DS Cart Whitelist - v11264.cia`](https://plailect.github.io/Guide/Nintendo%20DS%20Cart%20Whitelist%20-%20v11264.torrent) ([mirror](https://mega.nz/#!IxsnkTgT!bJ25Ne23-U5YX02gjQflKXTcKmffLLxuz0r4yQO7lrI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDVTc3cW9QRmIxRDQ))
 * <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([mirror](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
 * The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest) *(noscreeninit)*   
@@ -53,6 +54,7 @@ During this process, we also setup programs such as the following:
 9. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the `/cias/` folder on your SD card
 10. Copy `lumaupdater.cia` from the Luma3DS Updater zip to the `/cias/` folder on your SD card
 11. Copy `FBI.cia` from the FBI zip to the `/cias/` folder on your SD card
+12. Copy `Nintendo DS Cart Whitelist - v11264.cia` to the `/cias/` folder on your SD card
 12. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
 13. Create a folder named `luma` on the root of your SD card
 14. Create a folder named `payloads` in the `luma` folder on your SD card
@@ -138,6 +140,8 @@ During this process, we also setup programs such as the following:
 5. Navigate to `FBI.cia` and press (A) to install
 6. Navigate to `hblauncher_loader.cia` and press (A) to install
 7. Navigate to `lumaupdater.cia` and press (A) to install
+8. Navigate to `Nintendo DS Cart Whitelist - v11264.cia` and press (A) to install
+    + This one is especially important, some people will not be able to use DSi/DS functionality without installing this
 8. Exit with the home button
 9. Launch the Homebrew Launcher from the home menu
 10. Select "DSP Dump"
