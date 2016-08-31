@@ -11,7 +11,7 @@
 * The v3.2 release of [NTR CFW](https://github.com/44670/BootNTR/releases/tag/3.2)
 * The latest release of <a href="https://plailect.github.io/Guide/NTR%20Debugger.torrent" target="_blank">NTR Debugger</a> ([mirror](https://mega.nz/#!R1FRhLwa!5QzqrSQJoo7ZSJN0jyPeHcArtUTGbSrixDUEqEH2qY4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDVndWRkFLV0ZsbVk))
 * The 9.2.0 firmware pack zip file for your device and region:  
- +    <a href="https://plailect.github.io/Guide/9.2.0-20J(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - JPN</a> ([mirror](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDU2plUWwxa2gtV0E))    
+ +    <a href="https://plailect.github.io/Guide/9.2.0-20J(Full)_n3DS.torrent" target="_blank">New 3DS 9.2.0 - JPN</a> ([mirror](https://mega.nz/#!UwMmUIJJ!z10Q-iDl_hG8wkY8wV8_wN2RcKd9fJIyYldE2xwKsW8)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDU2plUWwxa2gtV0E))    
 
 #### Instructions
 
