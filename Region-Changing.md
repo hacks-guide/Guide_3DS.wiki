@@ -12,8 +12,7 @@ After this process, only Old 3DSs will be able to access the eShop after creatin
 
 * The latest release of [GodMode9](https://github.com/d0k3/GodMode9/releases/)
 * The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/latest)
-* The 9.2.0 ctrtransfer image for your device and region     
-*(if your device is not from one of these regions, just pick one that matches your device type)*:
+* The 9.2.0 ctrtransfer image for your device and the region you want to switch to     
   +    <a href="https://plailect.github.io/Guide/9.2.0-20E_ctrtransfer_n3ds.torrent" target="_blank">New 3DS 9.2.0 - EUR - ctrtransfer</a> ([mirror](https://mega.nz/#!lxcWTTCJ!AP8xIzlwdqsGOHRDHpVGhOR-grpPmjFVTTdocpUtt3w)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDYU5OSUg2NS1zajQ))  
   +    <a href="https://plailect.github.io/Guide/9.2.0-20J_ctrtransfer_n3ds.torrent" target="_blank">New 3DS 9.2.0 - JPN - ctrtransfer</a> ([mirror](https://mega.nz/#!llUzGZCK!D_e8RfhzUnBFX9sBv-bQXXBJ1ARftMyrLxPCZsCNvrY)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDcWF2dFNNeERPTFk))    
   +    <a href="https://plailect.github.io/Guide/9.2.0-20U_ctrtransfer_n3ds.torrent" target="_blank">New 3DS 9.2.0 - USA - ctrtransfer</a> ([mirror](https://mega.nz/#!d40QDS7S!OqBnsseshkzyDFNJRtHFm4Xh1J7Tmtggn73kY2jdncM)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDd2FMN181aS1NaVE))   
