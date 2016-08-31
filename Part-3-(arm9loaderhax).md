@@ -42,7 +42,7 @@ During this process, we also setup programs such as the following:
 
 ##### Section I - Prep work
 
-1. **Copy the `/files9/` folder on your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); the files inside could save you from total data loss if your break your system**
+1. **Copy the `/files9/` folder on your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); the files inside could save you from total data loss if you break your system**
 2. Create a folder named `cias` on the root of your SD card if it does not already exist
 3. Delete the `3ds` folder from the root of your SD card if it exists
 4. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card    
@@ -112,6 +112,8 @@ During this process, we also setup programs such as the following:
 9. Your device should now be able to boot properly once more.
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
     + If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4
+1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
+    + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 
 ##### Section V - Injecting FBI
 
@@ -129,8 +131,6 @@ During this process, we also setup programs such as the following:
 
 ##### Section VI - Finalizing setup
 
-1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
-    + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 2. Open Health and Safety (which is now FBI)
 3. Select "SD"
 4. Select "cias"
