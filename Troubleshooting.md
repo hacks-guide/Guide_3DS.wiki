@@ -35,10 +35,9 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 5. On **3DS #2**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to the system
 6. Return your SD cards to normal, then continue with the DSiWare Downgrade
 
-## <a name="ts_otp_helper" />Decrypt9 or Hourglass9 won't restore / can't find my NAND backup
+## <a name="ts_d9_backup" />Decrypt9 or Hourglass9 won't restore / can't find my NAND backup
 
 1. Make sure you do not have any folder named "Decrypt9" on **the root** of your SD card
-2. Try redownloading and recopying the OTPHelper files
 3. Try checking your SD card file system with something like `fsck.vfat <sd partition path>` (on *nix) or `CHKDSK <sd drive letter> /F` (on Windows)
 4. Try backing up your SD card files, then formatting it and copying them back
 5. Try a different SD card
