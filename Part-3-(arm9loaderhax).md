@@ -46,7 +46,7 @@ During this process, we also setup programs such as the following:
 2. Create a folder named `cias` on the root of your SD card if it does not already exist
 3. Delete the `3ds` folder from the root of your SD card if it exists
 4. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card    
-5. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card
+5. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card. If you do not have this backup, keep reading, there are instructions in Section IV for you to follow.
 6. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
 7. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
 8. Copy `arm11.bin` and `arm9.bin` from the SafeA9LHInstaller zip to the root of your SD card
@@ -93,6 +93,8 @@ During this process, we also setup programs such as the following:
 
 **If, before following this guide, you already had an EmuNAND or RedNAND setup and would like to move the contents of your previous EmuNAND or RedNAND to your new SysNAND CFW, now is the time to [follow Move RedNAND](Move-RedNAND).**
 
+**If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4**
+
 1. Open Hourglass9 from arm9loaderhax by holding Start on boot
 2. Go to "SysNAND Backup/Restore..."
 3. Select "SysNAND Restore (keep a9lh)"
@@ -111,7 +113,6 @@ During this process, we also setup programs such as the following:
 8. Reinsert your SD card into your 3DS
 9. Your device should now be able to boot properly once more.
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
-    + If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4
 1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
     + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 
