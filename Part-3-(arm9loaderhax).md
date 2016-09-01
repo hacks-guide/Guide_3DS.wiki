@@ -116,6 +116,7 @@ During this process, we also setup programs such as the following:
 9. Your device should now be able to boot properly once more.
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
 1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
+    + **Yes this is safe, stop opening Github issues about it.**
     + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 
 ##### Section V - Injecting FBI
