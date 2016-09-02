@@ -21,8 +21,6 @@ This guide uses arm9loaderhax, the newest and best method of Custom Firmware tha
 
 A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
 
-**ALL regions are now compatible thanks to the new method of installation!**
-
 This guide was written by me with the process refined and software developed by the fine folks over at #Cakey on Freenode. See the credits page for the full credits, this guide would not exist without them.
 
 **Your SD card should be [MBR, not GPT](http://www.howtogeek.com/245610/)**.
