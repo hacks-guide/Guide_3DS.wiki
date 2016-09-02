@@ -167,6 +167,14 @@ Keep your `NANDmin.bin` file, it can be restored by Hourglass9 to save you from 
 
 You can remove your NAND backups from `/files9/` as long as you still have them backed up to a safe location.
 
-You can remove any extra files from the root of the SD card that are not in the image.    
+#### You can remove any extra files and folders from the root of the SD card that are *not* in the following list:
 
-![SD Card](https://i.imgur.com/YybGKY3.png)
+| **Files and folders to keep on your SD card:** |
+|:----------------------------------------------:|
+| `3ds` |
+| `files9` |
+| `hblauncher` |
+| `luma` |
+| `Nintendo 3DS` |
+| `arm9loaderhax.bin` |
+| `boot.3dsx` |
