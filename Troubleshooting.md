@@ -18,6 +18,7 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 
 #### Instructions
 
+1. Open FBI
 3. Select "SD"
 4. Select "cias"
 8. Navigate to `TWL Version Data - v0.cia` and press (A) to install
