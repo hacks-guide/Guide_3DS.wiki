@@ -18,6 +18,16 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 
 #### Instructions
 
+##### Section I - Prep work
+
+1. Copy `TWL Version Data - v0.cia` to the `/cias/` folder on your SD card
+2. Copy `DS Download Play - v1024.cia` to the `/cias/` folder on your SD card
+3. Copy `DS Internet - v2048.cia` to the `/cias/` folder on your SD card
+4. Copy `Nintendo DS Cart Whitelist - v11264.cia` to the `/cias/` folder on your SD card
+5. Copy either `New_3DS TWL_FIRM - v9936.cia`  or `Old_3DS TWL_FIRM - v8817.cia` to the `/cias/` folder on your SD card
+
+##### Section II - Installing titles
+
 1. Open FBI
 3. Select "SD"
 4. Select "cias"
