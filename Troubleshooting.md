@@ -16,8 +16,16 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 * <a href="https://plailect.github.io/Guide/DS%20Download%20Play%20-%20v1024.torrent" target="_blank">`DS Download Play - v1024.cia`</a> ([mirror](https://mega.nz/#!F5lE1AhI!gOLs2jXfLavNnTmLT3MfsxayKJYPV5RHgKPpJ5Nvp6M)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDNXhDbDI5XzhFdkk))
 * <a href="https://plailect.github.io/Guide/Nintendo%20DS%20Cart%20Whitelist%20-%20v11264.torrent" target="_blank">`Nintendo DS Cart Whitelist - v11264.cia`</a> ([mirror](https://mega.nz/#!IxsnkTgT!bJ25Ne23-U5YX02gjQflKXTcKmffLLxuz0r4yQO7lrI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDVTc3cW9QRmIxRDQ))
 
-####
+#### Instructions
 
+3. Select "SD"
+4. Select "cias"
+8. Navigate to `TWL Version Data - v0.cia` and press (A) to install
+8. Navigate to `DS Download Play - v1024.cia` and press (A) to install
+8. Navigate to `DS Internet - v2048.cia` and press (A) to install
+8. Navigate to `Nintendo DS Cart Whitelist - v11264.cia` and press (A) to install
+9. Navigate to either `New_3DS TWL_FIRM - v9936.cia`  or `Old_3DS TWL_FIRM - v8817.cia` and press (A) to install
+8. Exit with the home button
 
 ## <a name="ts_browser" />A browser based exploit is not working
 Browser based exploits (such as browserhax or 2xrsa) are often unstable and crash frequently, but they can sometimes be fixed by doing the following steps.
