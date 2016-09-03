@@ -25,7 +25,13 @@ During this process, we also setup programs such as the following:
 
 #### What you need
 
-* [`Nintendo DS Cart Whitelist - v11264.cia`](https://plailect.github.io/Guide/Nintendo%20DS%20Cart%20Whitelist%20-%20v11264.torrent) ([mirror](https://mega.nz/#!IxsnkTgT!bJ25Ne23-U5YX02gjQflKXTcKmffLLxuz0r4yQO7lrI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDVTc3cW9QRmIxRDQ))
+* The TWL_FIRM `.cia` for your device
+    + <a href="https://plailect.github.io/Guide/New_3DS%20TWL_FIRM%20-%20v9936.torrent" target="_blank">`New_3DS TWL_FIRM - v9936.cia`</a> ([mirror](https://mega.nz/#!JhNhCZhI!8k1kN-c6FvQecyBg7sBEdVIFC7foZx3tFrpHMF64Jr0)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDTHZpeWlFWjQ5TDA))
+    + <a href="https://plailect.github.io/Guide/Old_3DS%20TWL_FIRM%20-%20v8817.torrent" target="_blank">`Old_3DS TWL_FIRM - v8817.cia`</a> ([mirror](https://mega.nz/#!R9cjyBII!IQ0tBU-uH_NaRrZYH5jXOvZcjFKSIkrDs3yyDjm82k0)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRXgwUTlOcnFPZkE))
+* <a href="https://plailect.github.io/Guide/TWL%20Version%20Data%20-%20v0.torrent" target="_blank">`TWL Version Data - v0.cia`</a> ([mirror](https://mega.nz/#!twtwGLaZ!jr6jZySnZUJnQzGU2HW2_egysMzF7QMhG2avtu7jjLg)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDbEx0RW1MSG5ya3c))
+* <a href="https://plailect.github.io/Guide/DS%20Internet%20-%20v2048.torrent" target="_blank">`DS Internet - v2048.cia`</a> ([mirror](https://mega.nz/#!A59yiRzR!VNOn8q3rOZOdz_yUPt60kc2xzorNk33X2LjLPr38oy4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDWGdQU2lMRV9Wek0))
+* <a href="https://plailect.github.io/Guide/DS%20Download%20Play%20-%20v1024.torrent" target="_blank">`DS Download Play - v1024.cia`</a> ([mirror](https://mega.nz/#!F5lE1AhI!gOLs2jXfLavNnTmLT3MfsxayKJYPV5RHgKPpJ5Nvp6M)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDNXhDbDI5XzhFdkk))
+* <a href="https://plailect.github.io/Guide/Nintendo%20DS%20Cart%20Whitelist%20-%20v11264.torrent" target="_blank">Nintendo DS Cart Whitelist - v11264.cia</a> ([mirror](https://mega.nz/#!IxsnkTgT!bJ25Ne23-U5YX02gjQflKXTcKmffLLxuz0r4yQO7lrI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDVTc3cW9QRmIxRDQ))
 * <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([mirror](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
 * The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest) *(noscreeninit)*   
@@ -141,8 +147,12 @@ During this process, we also setup programs such as the following:
 5. Navigate to `FBI.cia` and press (A) to install
 6. Navigate to `hblauncher_loader.cia` and press (A) to install
 7. Navigate to `lumaupdater.cia` and press (A) to install
-8. Navigate to `Nintendo DS Cart Whitelist - v11264.cia` and press (A) to install
-    + This one is especially important, some people will not be able to use DSi/DS functionality without installing this
+8. **Navigate to `TWL Version Data - v0.cia` and press (A) to install**
+8. **Navigate to `DS Download Play - v1024.cia` and press (A) to install**
+8. **Navigate to `DS Internet - v2048.cia` and press (A) to install**
+8. **Navigate to `Nintendo DS Cart Whitelist - v11264.cia` and press (A) to install**
+9. **Navigate to either `New_3DS TWL_FIRM - v9936.cia`  or `Old_3DS TWL_FIRM - v8817.cia` and press (A) to install**
+    + _**These TWL / DS titles are especially important, some people will not be able to use DSi/DS functionality without installing them**_
 8. Exit with the home button
 9. Launch the Homebrew Launcher from the home menu
 10. Select "DSP Dump"
