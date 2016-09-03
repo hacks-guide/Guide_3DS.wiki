@@ -4,6 +4,21 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 
 **If you still cannot solve your issue and need to reach out for help, please paste the contents of all relevant .log files from the root of your SD card into a [Gist](https://gist.github.com/), then come for help prepared with a detailed description of your problem and what you've tried.**
 
+## <a name="twl_broken" />DSi / DS functionality is broken after completing the guide
+
+#### What you need
+
+* The TWL_FIRM `.cia` for your device
+    + <a href="https://plailect.github.io/Guide/New_3DS%20TWL_FIRM%20-%20v9936.torrent" target="_blank">`New_3DS TWL_FIRM - v9936.cia`</a> ([mirror](https://mega.nz/#!JhNhCZhI!8k1kN-c6FvQecyBg7sBEdVIFC7foZx3tFrpHMF64Jr0)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDTHZpeWlFWjQ5TDA))
+    + <a href="https://plailect.github.io/Guide/Old_3DS%20TWL_FIRM%20-%20v8817.torrent" target="_blank">`Old_3DS TWL_FIRM - v8817.cia`</a> ([mirror](https://mega.nz/#!R9cjyBII!IQ0tBU-uH_NaRrZYH5jXOvZcjFKSIkrDs3yyDjm82k0)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRXgwUTlOcnFPZkE))
+* <a href="https://plailect.github.io/Guide/TWL%20Version%20Data%20-%20v0.torrent" target="_blank">`TWL Version Data - v0.cia`</a> ([mirror](https://mega.nz/#!twtwGLaZ!jr6jZySnZUJnQzGU2HW2_egysMzF7QMhG2avtu7jjLg)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDbEx0RW1MSG5ya3c))
+* <a href="https://plailect.github.io/Guide/DS%20Internet%20-%20v2048.torrent" target="_blank">`DS Internet - v2048.cia`</a> ([mirror](https://mega.nz/#!A59yiRzR!VNOn8q3rOZOdz_yUPt60kc2xzorNk33X2LjLPr38oy4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDWGdQU2lMRV9Wek0))
+* <a href="https://plailect.github.io/Guide/DS%20Download%20Play%20-%20v1024.torrent" target="_blank">`DS Download Play - v1024.cia`</a> ([mirror](https://mega.nz/#!F5lE1AhI!gOLs2jXfLavNnTmLT3MfsxayKJYPV5RHgKPpJ5Nvp6M)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDNXhDbDI5XzhFdkk))
+* <a href="https://plailect.github.io/Guide/Nintendo%20DS%20Cart%20Whitelist%20-%20v11264.torrent" target="_blank">`Nintendo DS Cart Whitelist - v11264.cia`</a> ([mirror](https://mega.nz/#!IxsnkTgT!bJ25Ne23-U5YX02gjQflKXTcKmffLLxuz0r4yQO7lrI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDVTc3cW9QRmIxRDQ))
+
+####
+
+
 ## <a name="ts_browser" />A browser based exploit is not working
 Browser based exploits (such as browserhax or 2xrsa) are often unstable and crash frequently, but they can sometimes be fixed by doing the following steps.
 
