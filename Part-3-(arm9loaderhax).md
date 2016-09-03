@@ -147,8 +147,8 @@ During this process, we also setup programs such as the following:
 12. Reboot while holding Start to launch Hourglass9
 13. Go to "SysNAND Backup/Restore", then select "Health&Safety Inject"
 14. Select `hs.app` (the original one that doesn't contain FBI), then press (A) and confirm to inject
-15. Press (Start) on the main menu to reboot!/
-16. If DSi / DS functionality has broken (such as DS carts or DSiWare no longer working), [follow this troubleshooting guide](Troubleshooting#twl_broken)
+15. Press (Start) on the main menu to reboot!
+16. **If DSi / DS functionality has broken (such as DS carts or DSiWare no longer working), [follow this troubleshooting guide](Troubleshooting#twl_broken)**
 
 You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing (A). *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
 
