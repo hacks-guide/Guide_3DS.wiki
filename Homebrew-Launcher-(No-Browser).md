@@ -11,15 +11,18 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
 
 1. Copy _the contents of_ the `starter` folder in `starter.zip` to the root of your SD card, then put the SD card back into your 3DS
 2. Use one of the following alternate entrypoints to get into the homebrew launcher:
-    + [smashbroshax](https://gbatemp.net/threads/397194/) *(requires Super Smash Bros __(if it is a cart, it must have "Nintendo Network" instead of "amiibo" on the cover, otherwise it is a reprint with an updated game version)__ and __only works on New 3DS__)*
-    + [supermysterychunkhax](https://smd.salthax.org/) *(requires Pokemon Super Mystery Dungeon and another 3DS which has the Homebrew Launcher)*
-    + [freakyhax](http://plutooo.github.io/freakyhax/) *(requires Freakyforms Deluxe)*
-    + [basehaxx](http://mrnbayoh.github.io/basehaxx/) *(requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the Homebrew Launcher)*
-    + [BASICSploit](https://mrnbayoh.github.io/basicsploit/) *(requires SmileBASIC USA v3.2.1)*
-    + [smilehax](https://plutooo.github.io/smilehax/) *(requires SmileBASIC USA or JPN v3.3.1)*
-    + [stickerhax](https://github.com/yellows8/stickerhax) *(requires Paper Mario: Sticker Star and another 3DS which has the Homebrew Launcher)*    
-    + [Ninjhax](http://smealum.github.io/ninjhax2/) *(requires Cubic Ninja)*
-    + [oot3dhax](https://github.com/yellows8/oot3dhax) *(requires Ocarina of Time 3D and either a powersaves or another 3DS which has the Homebrew Launcher)*    
+    + **EUR / JPN / USA**
+        + [smashbroshax](https://gbatemp.net/threads/397194/) *(requires Super Smash Bros __(if it is a cart, it must have "Nintendo Network" instead of "amiibo" on the cover, otherwise it is a reprint with an updated game version)__ and __only works on New 3DS__)*
+        + [supermysterychunkhax](https://smd.salthax.org/) *(requires Pokemon Super Mystery Dungeon and another 3DS which has the Homebrew Launcher)*
+        + [freakyhax](http://plutooo.github.io/freakyhax/) *(requires Freakyforms Deluxe)*
+        + [basehaxx](http://mrnbayoh.github.io/basehaxx/) *(requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the Homebrew Launcher)*
+        + [BASICSploit](https://mrnbayoh.github.io/basicsploit/) *(requires SmileBASIC USA v3.2.1)*
+        + [smilehax](https://plutooo.github.io/smilehax/) *(requires SmileBASIC USA or JPN v3.3.1)*
+        + [stickerhax](https://github.com/yellows8/stickerhax) *(requires Paper Mario: Sticker Star and another 3DS which has the Homebrew Launcher)*    
+        + [Ninjhax](http://smealum.github.io/ninjhax2/) *(requires Cubic Ninja)*
+        + [oot3dhax](https://github.com/yellows8/oot3dhax) *(requires Ocarina of Time 3D and either a powersaves or another 3DS which has the Homebrew Launcher)*    
+    + **KOR**
+        + [basehaxx](http://mrnbayoh.github.io/basehaxx/) *(requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the Homebrew Launcher)*
 
 ### All versions above 9.2.0 should continue to [9.2.0 Downgrade](9.2.0-Downgrade).
 
