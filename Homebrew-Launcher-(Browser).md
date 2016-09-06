@@ -56,6 +56,7 @@ If you change your language while menuhax is installed, you will need to do the 
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
+    + KOR Region: Delete `000000A9`
 
 ### All versions above 9.2.0 should continue to [9.2.0 Downgrade](9.2.0-Downgrade).
 
