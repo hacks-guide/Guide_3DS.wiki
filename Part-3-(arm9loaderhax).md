@@ -94,7 +94,9 @@ During this process, we also setup programs such as the following:
 
 **If, before following this guide, you already had an EmuNAND or RedNAND setup and would like to move the contents of your previous EmuNAND or RedNAND to your new SysNAND CFW, now is the time to [follow Move RedNAND](Move-RedNAND).**
 
-**If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4**
+**If you are on Old 3DS and do not have any usable NAND backups, you can just Update your CFW SysNAND to the latest version with the System Settings. Yes this is safe.**
+
+**If you are on New 3DS and do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4**
 
 1. Open Hourglass9 from arm9loaderhax by holding Start on boot
 2. Go to "SysNAND Backup/Restore..."

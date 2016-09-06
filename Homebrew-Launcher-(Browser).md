@@ -1,4 +1,4 @@
-**Browserhax will work for EUR / JPN / USA regions ONLY!**
+**Browserhax will work for EUR / JPN / USA / KOR regions ONLY!**
 
 The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher before the rest of the system starts.
 
