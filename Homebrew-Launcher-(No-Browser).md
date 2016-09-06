@@ -20,15 +20,26 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
     + [stickerhax](https://github.com/yellows8/stickerhax) *(requires Paper Mario: Sticker Star and another 3DS which has the Homebrew Launcher)*    
     + [Ninjhax](http://smealum.github.io/ninjhax2/) *(requires Cubic Ninja)*
     + [oot3dhax](https://github.com/yellows8/oot3dhax) *(requires Ocarina of Time 3D and either a powersaves or another 3DS which has the Homebrew Launcher)*    
-3. Open the menuhax_manager application
-4. Press (A) to install, it may show some errors but that's fine as long as it shows "Install finished successfully" towards the end
-    + If you are prompted to "override the detected system version," press (B) to decline
-5. Go back to the main menuhax_manager menu, then select "Configure menuhax"
-6. Press (A) to continue, then select "Type1"
-7. Hold (Down) on the D-Pad, then tap the touch screen; this is the recommended button to use for launching menuhax in this guide because it does not interfere with any other functions of tools we will be using
-8. Go back to the main menuhax_manager menu, then press (Start) to exit back into the Homebrew Launcher
-9. Press the (Start) button then press (A) to reboot
 
-You can now hold D-Pad (Down) while the system is booting to launch the Homebrew Launcher
+### All versions above 9.2.0 should continue to [9.2.0 Downgrade](9.2.0-Downgrade).
 
-You can now continue from [9.2.0 Downgrade](9.2.0-Downgrade) *(even if you are already on a version from 9.0.0 to 9.2.0)*.
+___
+
+### If you are between 9.0.0 and 9.2.0, do the following:
+
+#### What you need
+
+* The Homebrew Launcher and an installed entrypoint (such as menuhax)
+* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/latest)
+
+#### Instructions
+
+1. Create a folder named `files9` on the root of your SD card if it does not already exist
+3. Copy the `Decrypt9WIP` folder from the Decrypt9WIP zip to `/3ds/` on your SD card
+6. Reinsert your SD card into your 3DS
+1. Check the system settings, you should be on 9.2.0
+2. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
+3. Open Decrypt9WIP **(This can sometimes take a few tries)**
+    + If you cannot launch Decrypt9WIP after many tries, you most likely have a partial downgrade and should redo Section II
+
+You can now continue to [Part 2 - 2.1.0 ctrtransfer](Part-2-(2.1.0-ctrtransfer)).
