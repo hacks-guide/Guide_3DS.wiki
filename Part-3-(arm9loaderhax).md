@@ -69,7 +69,7 @@ During this process, we also setup programs such as the following:
     + If you get a glitched screen, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh_screen)
 3. Press (Select) to Full Install
 4. The installer will now install arm9loaderhax on your device (this is very fast)
-5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
+5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" on *New 3DS* is normal (*New 3DS* Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
 6. Shut down your console, hold the power button until it turns off if necessary
 7. Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card your 2.1.0 3DS
 
@@ -88,7 +88,7 @@ During this process, we also setup programs such as the following:
     + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
 4. Press Start to save and reboot
     + If it freezes, hold the power button until it shuts down, then continue with the instructions
-5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
+5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" on *New 3DS* is normal (*New 3DS* Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
 
 ##### Section IV - Restoring the System
 
