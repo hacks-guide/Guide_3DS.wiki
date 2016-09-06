@@ -51,8 +51,8 @@ If you are using a game for hax because your browser version is incompatible, yo
 
 You can now hold D-Pad (Down) while the system is booting to launch the Homebrew Launcher
 
-If you change your language while menuhax is installed, you will need to do the following:        
-+ Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card    
+If you change your language while menuhax is installed, you will need to do the following:           
++ Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card        
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
