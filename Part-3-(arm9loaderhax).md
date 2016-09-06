@@ -45,7 +45,8 @@ During this process, we also setup programs such as the following:
 1. **Copy the `/files9/` folder on your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); the files inside could save you from total data loss if you break your system**
 2. Create a folder named `cias` on the root of your SD card if it does not already exist
 3. Delete the `3ds` folder from the root of your SD card if it exists
-4. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card    
+4. **Copy _the contents of_ the `starter` folder in `starter.zip` to the root of your SD card**
+    + This will include a brand new `3ds` folder to replace the one you just deleted
 5. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card. If you do not have this backup, keep reading, there are instructions in Section IV for you to follow.
 6. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
 7. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
@@ -111,7 +112,7 @@ During this process, we also setup programs such as the following:
     + New 3DS: [`firmware.bin`](https://plailect.github.io/Guide/n3ds_firmware.torrent) ([mirror](https://mega.nz/#!N1cjRRqI!Et3l_IGe8rjCaBu6IXbfC4WhQkZqTNPMYW7f173mY8E)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3N4alpDTmFCV00))
     + Old 3DS: [`firmware.bin`](https://plailect.github.io/Guide/o3ds_firmware.torrent) ([mirror](https://mega.nz/#!x10nBDYD!1vtMEQw_1R5-1ezzETAqJGoSVXtROldh-809RE9-zR4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDeU1NbWtlUURLWGs))
 8. Reinsert your SD card into your 3DS
-9. Your device should now be able to boot properly once more.
+9. Your device should now be able to boot properly once more
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
 1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
     + **Yes this is safe, stop opening Github issues about it.**

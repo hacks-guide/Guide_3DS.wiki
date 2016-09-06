@@ -1,8 +1,8 @@
-**This will work for JPN New 3DS ONLY!**
+**NTR Cubic Ninja will work for JPN New 3DS ONLY!**
 
 #### What you need
 
-* [Cubic Ninja](http://www.amazon.com//dp/B004SG211I)
+* [JPN Cubic Ninja](https://www.amazon.com/dp/B004QL7M0A)
 * The latest release of [Decrypt9WIP9](https://github.com/d0k3/Decrypt9WIP/releases/latest)
 * <a href="https://plailect.github.io/Guide/3ds-private-update-server.torrent" target="_blank">`3ds-private-update-server.zip`</a> ([mirror](https://mega.nz/#!pgESgZYB!7ijunOSRA3kLF4BUOptrU6etNhuSHOddUvv1gCmdcAU)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDUmFNaUVFQVBtQzQ))
 * [WAMPSERVER (PHP 5.5) 2.5](http://www.wampserver.com/en/#download-wrapper)

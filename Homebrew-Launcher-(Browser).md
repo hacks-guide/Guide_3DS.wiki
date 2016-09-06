@@ -1,3 +1,5 @@
+**Browserhax will work for EUR / JPN / USA regions ONLY!**
+
 The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher before the rest of the system starts.
 
 **9.0.0 - 9.8.0**: Skip changing the date and time and initializing savedata in the beginning.
@@ -26,7 +28,7 @@ If you are using a game for hax because your browser version is incompatible, yo
 
 #### Instructions
 
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card, then put the SD card back into your 3DS
+1. Copy _the contents of_ the `starter` folder in `starter.zip` to the root of your SD card, then put the SD card back into your 3DS
 2. Open the theme menu, change your theme to any other theme, then switch back. This will initialize the theme data and is required
 3. Launch the Settings application
 4. Change the date to `January 1, 2000`
