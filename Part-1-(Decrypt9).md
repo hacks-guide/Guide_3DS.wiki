@@ -8,7 +8,7 @@ The two columns of the chart refer to the last number of your version (which cor
 
 In the case of "5.0.0-0U" for example, you would follow the "No Browser" column and 5.0.0 to 5.1.0 row because the system is on the a system version in that range and has no browser installed.
 
-##### For all versions you can [Cart Update](Cart-Update) to a higher version in the same column to follow its instructions instead.
+**For all versions you can [Cart Update](Cart-Update) to a higher version in the same column to follow its instructions instead.**
 
 Select the specific for the version and region you are using from the chart below:
 
