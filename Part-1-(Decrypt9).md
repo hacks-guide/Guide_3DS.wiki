@@ -1,10 +1,10 @@
 The first thing this guide will do is get you running Decrypt9, which is a multipurpose toolkit that will allow us to install the version 2.1.0, which contains a vulnerability that is needed for further exploitation of the system.
 
-****If you have already hacked your 3DS before to get an EmuNAND or RedNAND setup, and would like to move the contents of your previous EmuNAND or RedNAND to your new SysNAND CFW, you should follow all instructions and restore your existing RedNAND when prompted once you reach [Part 3 - arm9loaderhax](Part-3-(arm9loaderhax)).****
+**If you have already hacked your 3DS before to get an EmuNAND or RedNAND setup, and would like to move the contents of your previous EmuNAND or RedNAND to your new SysNAND CFW, you should follow all instructions and restore your existing RedNAND when prompted once you reach [Part 3 - arm9loaderhax](Part-3-(arm9loaderhax)).**
 
 The two columns of the chart refer to the last number of your version (which corresponds to the browser version installed to the system). If the version is -0 then you do not have a browser, while any number above -0 indicates a browser is installed.
 
-****The "from" and "to" fields are inclusive. This means that, for example, the "from 9.0.0 to 9.2.0" row includes 9.0.0, 9.1.0, and 9.2.0.****
+**The "from" and "to" fields are inclusive. This means that, for example, the "from 9.0.0 to 9.2.0" row includes 9.0.0, 9.1.0, and 9.2.0.**
 
 In the case of "5.0.0-0U" for example, you would follow the "No Browser" column and 5.0.0 to 5.1.0 row because the system is on the a system version in that range and has no browser installed.
 
