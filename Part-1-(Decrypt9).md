@@ -12,17 +12,17 @@ In the case of "5.0.0-0U" for example, you would follow the "No Browser" column 
 
 Select the specific for the version and region you are using from the chart below:
 
-*BOTH = New 3DS and Old 3DS compatible*    
-*NEW = New 3DS compatible ONLY*    
-*OLD = Old 3DS compatible ONLY*    
+**BOTH = New 3DS and Old 3DS compatible**    
+**NEW = New 3DS compatible ONLY**    
+**OLD = Old 3DS compatible ONLY**    
 
-*ALL = All regions compatible*    
-*EUR = European regions compatible*    
-*JPN = Japanese regions compatible*    
-*USA = American regions compatible*    
-*CHN = Chinese regions compatible*    
-*KOR = Korean regions compatible*    
-*TWN = Taiwanese regions compatible*    
+**ALL = All regions compatible**    
+**EUR = European regions compatible**    
+**JPN = Japanese regions compatible**    
+**USA = American regions compatible**    
+**CHN = Chinese regions compatible**    
+**KOR = Korean regions compatible**    
+**TWN = Taiwanese regions compatible**    
 
 | From | To | No Browser | Browser |
 |:-:|:-:|:-:|:-:|
