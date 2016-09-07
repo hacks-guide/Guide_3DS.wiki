@@ -22,6 +22,7 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
         + [Ninjhax](http://smealum.github.io/ninjhax2/) *(requires Cubic Ninja)*
         + [oot3dhax](https://github.com/yellows8/oot3dhax) *(requires Ocarina of Time 3D and either a powersaves or another 3DS which has the Homebrew Launcher)*    
     + **KOR**
+        + [stickerhax](https://github.com/yellows8/stickerhax) *(requires Paper Mario: Sticker Star and another 3DS which has the Homebrew Launcher)* 
         + [basehaxx](http://mrnbayoh.github.io/basehaxx/) *(requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the Homebrew Launcher)*
 
 ### All versions above 9.2.0 should continue to [9.2.0 Downgrade](9.2.0-Downgrade).

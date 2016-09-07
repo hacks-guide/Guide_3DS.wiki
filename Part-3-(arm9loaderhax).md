@@ -116,8 +116,8 @@ During this process, we also setup programs such as the following:
 8. Reinsert your SD card into your 3DS
 9. Your device should now be able to boot properly once more
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
-1. Update your CFW SysNAND to the latest version using system settings (if it is not already)
-    + **Yes this is safe, stop opening Github issues about it.**
+1. Update your 3DS by going to System Settings, then "Other Settings", then going all the way to the right and using "System Update"
+    + **Yes this is safe, stop asking about it.**
     + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 
 ##### Section V - Injecting FBI
