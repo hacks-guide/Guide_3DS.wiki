@@ -1,5 +1,3 @@
-**_Never_ format a 2DS while on a version <6.0.0 or you will be unable to complete initial setup and will brick!**
-
 The first thing this guide will do is get you running Decrypt9, which is a multipurpose toolkit that will allow us to install the version 2.1.0, which contains a vulnerability that is needed for further exploitation of the system.
 
 **If you have already hacked your 3DS before to get an EmuNAND or RedNAND setup, and would like to move the contents of your previous EmuNAND or RedNAND to your new SysNAND CFW, you should follow all instructions and restore your existing RedNAND when prompted once you reach [Part 3 - arm9loaderhax](Part-3-(arm9loaderhax)).**
