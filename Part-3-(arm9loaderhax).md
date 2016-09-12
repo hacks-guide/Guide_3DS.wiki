@@ -173,7 +173,7 @@ You can remove your NAND backups from `/files9/` as long as you still have them 
 |:----------------------------------------------:|
 | `3ds` |
 | `files9` |
-| `hblauncher` |
+| `hblauncherloader` |
 | `luma` |
 | `Nintendo 3DS` |
 | `arm9loaderhax.bin` |
