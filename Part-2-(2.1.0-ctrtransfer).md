@@ -2,7 +2,7 @@
 
 If you downgrade to 2.1.0 on **New 3DS** or **2DS** and **left Wireless Communication off**, you can re-enable the wireless by removing the battery for several seconds then booting back up.
 
-**_Never_ format a 2DS while on a version <6.0.0 or you will be unable to complete initial setup and will BRICK!**
+**Never format a 2DS while on a version <6.0.0 or you will be unable to complete initial setup and will BRICK!**
 
 ___
 
