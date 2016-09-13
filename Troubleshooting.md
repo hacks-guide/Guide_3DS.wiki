@@ -73,13 +73,26 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 
 ## <a name="ts_sys_down" />Black screen on SysNAND boot
 
-1. Try booting with your SD card out, and then reinserting it after booting    1. Power off your 3DS by holding down the power button    2. Take out the SD card    3. Power on the 3DS    4. When the home menu appears, reinsert your SD card2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND3. Try booting into recovery mode and updating your system.    
+1. Try booting with your SD card out, and then reinserting it after booting.
+    1. Power off your 3DS by holding down the power button.
+    2. Take out the SD card.
+    3. Power on the 3DS.
+    4. When the home menu appears, reinsert your SD card.
+2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND.
+3. Try booting into recovery mode and updating your system.    
     *This probably will not work for an Old 3DS downgraded to 2.1.0*    
     **This will BRICK a New 3DS downgraded to 2.1.0**
-    1. Power off your 3DS by holding down the power button    2. Hold L+R+A+Up    3. Power on the 3DS    4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version and it is possible to downgrade from it* and attempt the downgrade again4. Your 3DS may be bricked. For support, ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/)
+    1. Power off your 3DS by holding down the power button.
+    2. Hold L+R+A+Up.
+    3. Power on the 3DS.
+    4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version and it is possible to downgrade from it* and attempt the downgrade again.
+4. Your 3DS may be bricked. For support, ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).
+
 ## <a name="ts_sys_a9lh" />Black screen on SysNAND boot after installing arm9loaderhax
 
-1. Ensure you have a working payload    1. Check for the existence of `arm9loaderhax.bin` in the root of your SD card2. Try resetting Luma's config and fix options
+1. Ensure you have a working payload.
+    1. Check for the existence of `arm9loaderhax.bin` in the root of your SD card.
+2. Try resetting Luma's config and fix options
     1. Delete `/luma/config.bin` from your SD card
     2. Set your options when it boots
 3. Test booting Hourglass9
@@ -95,9 +108,15 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 5. If you did **not** start Part 1 with a NAND between 4.0.0 and 4.5.0, make sure you do not have a `firmware.bin` file in `/luma/`
 6. If you started Part 1 with a firmware between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
     + Old 3DS: [`firmware.bin`](https://plailect.github.io/Guide/o3ds_firmware.torrent) ([mirror](https://mega.nz/#!x10nBDYD!1vtMEQw_1R5-1ezzETAqJGoSVXtROldh-809RE9-zR4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDeU1NbWtlUURLWGs))
-7. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDanVaR3FTUTFqNFU))    1. Rename `/arm9loaderhax.bin`, if it exists, to something else    2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root    3. Insert your SD card into your 3DS and power on    4. Press (A). Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked8. If you previously downgraded with Gateway, read [this](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
-9. Try following [9.2.0 ctrtransfer](9.2.0-ctrtransfer)
-10. Ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/)
+7. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDanVaR3FTUTFqNFU)).
+    1. Rename `/arm9loaderhax.bin`, if it exists, to something else.
+    2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
+    3. Insert your SD card into your 3DS and power on.
+    4. Press (A). Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
+8. If you previously downgraded with Gateway, read [this](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
+9. Try following [9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4.
+10. Ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).
+
 ## <a name="ts_sys_blue" />Blue screen on boot (bootrom error)
 
 1. Your 3DS is bricked2. You will need to get a [hardmod](https://gbatemp.net/threads/414498/) or repair / replace the device
