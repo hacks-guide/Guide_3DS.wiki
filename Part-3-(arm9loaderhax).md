@@ -110,8 +110,7 @@ During this process, we also setup programs such as the following:
     + CHN Region: Delete `000000A1`
     + KOR Region: Delete `000000A9`
     + TWN Region: Delete `000000B1`
-7. If you started Part 1 with a NAND between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
-    + New 3DS: [`firmware.bin`](https://plailect.github.io/Guide/n3ds_firmware.torrent) ([mirror](https://mega.nz/#!N1cjRRqI!Et3l_IGe8rjCaBu6IXbfC4WhQkZqTNPMYW7f173mY8E)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3N4alpDTmFCV00))
+7. If you started Part 1 with a firmware between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
     + Old 3DS: [`firmware.bin`](https://plailect.github.io/Guide/o3ds_firmware.torrent) ([mirror](https://mega.nz/#!x10nBDYD!1vtMEQw_1R5-1ezzETAqJGoSVXtROldh-809RE9-zR4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDeU1NbWtlUURLWGs))
 8. Reinsert your SD card into your 3DS
 9. Your device should now be able to boot properly once more
