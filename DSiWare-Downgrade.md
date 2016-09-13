@@ -91,6 +91,13 @@ System Transfers can only be performed once a week.
 9. Press (A) on the current directory and paste `public.sav`
 10. Press (B) to get back to the main menu
 11. Press (Start) to exit
+3. Launch your DSiWare game on **3DS #1**
+4. Test if the save is functional
+  + Fieldrunners: Touch the 'Scores' button at the main menu
+  + Legends of Exidia: After pressing (A) or (Start) at the two title screens, select the first save slot and press continue
+  + Guitar Rock Tour: Scroll down and go to High-Scores -> Drums -> Easy
+  + If your game has an error about `boot.nds`, **then the exploit has been successful**
+  + If your game behaves normally and does not give you this error, then you should stop and figure out what went wrong
 
 ##### Section IV - System Transfer
 
