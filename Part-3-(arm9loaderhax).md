@@ -42,7 +42,7 @@ During this process, we also setup programs such as the following:
 
 ##### Section I - Prep work
 
-1. **Copy the `/files9/` folder on your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); the files inside could save you from total data loss if you break your system**
+1. **If it exists, copy the `/files9/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage); the files inside could save you from total data loss if you break your system**
 2. Create a folder named `cias` on the root of your SD card if it does not already exist
 3. Delete the `3ds` folder from the root of your SD card if it exists
 4. **Copy _the contents of_ the `starter` folder in `starter.zip` to the root of your SD card**
