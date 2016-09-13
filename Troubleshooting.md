@@ -39,22 +39,26 @@ If you are unable to boot your 3DS, please look for the section relevant to you,
 
 ## <a name="ts_browser" />A browser based exploit is not working
 Browser based exploits (such as browserhax or 2xrsa) are often unstable and crash frequently, but they can sometimes be fixed by doing the following steps
+
 1. Open the browser, then open the browser settings
     1. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data)
     2. Try the exploit again
 
 ## <a name="ts_safe_a9lh" />System boots directly SafeA9LHInstaller
-You copied the wrong `arm9loaderhax.bin` file to your SD card (you were only supposed to copy the `3ds` folder and `SafeA9LHInstaller.dat` file from the SafeA9LHInstaller zip)
+You copied the wrong `arm9loaderhax.bin` file to your SD card (you were only supposed to copy the `3ds` folder and `SafeA9LHInstaller.dat` file from the SafeA9LHInstaller zip)    
+
 1. Use the correct `arm9loaderhax.bin`
     1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
     2. Reboot holding select and continue
 
 ## <a name="ts_safe_a9lh_screen" />SafeA9LHInstaller shows a glitched screen
 This happens occasionally, but the reason is unknown. The buttons will still work, but the screen will be glitched looking
+
 1. Follow instructions as normal
     1. Press (Select) and arm9loaderhax will be installed
     2. The console will reboot
         + If the console does not reboot, wait 10 seconds, then power off your 3DS by holding down the power button
+
 ## <a name="ts_dsiware" />After doing the DSiWare Downgrade, my hacked save is gone
 
 1. If you don't have the game at all, link the NNID you bought the game with to **3DS #2** and download it on **3DS #2**
