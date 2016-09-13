@@ -123,4 +123,5 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 
 ## <a name="ts_sys_blue" />Blue screen on boot (bootrom error)
 
-1. Your 3DS is bricked2. You will need to get a [hardmod](https://gbatemp.net/threads/414498/) or repair / replace the device
+1. Your 3DS is bricked
+2. You will need to get a [hardmod](https://gbatemp.net/threads/414498/) or repair / replace the device
