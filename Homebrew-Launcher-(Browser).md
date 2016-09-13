@@ -8,16 +8,14 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
 
 **10.7.0 - 11.0.0**: Skip changing the date and time and initializing savedata in the beginning.
 
-<!---
-This isn't needed yet since 10.7 and 11.0 already use the latest browser version and will pass the check
-
-**10.7.0 - 11.0.0**: Start on "Part 1 - Decrypt9"
+**10.7.0 - 11.0.0**: Block the browser version check
   + **Set your primary DNS to `107.211.140.065` before launching the browser so as not to trigger the browser version check.**
   + If on this browser version, you ever receive a message to update your browser, it is because your browser has detected it is not running the latest version.
   + Once this message appears for the first time, it is impossible to get rid of it so you must use a [non-browser entrypoint](Homebrew-Launcher-(No-Browser)).
--->
 
 **11.0.0: You MUST have [downgraded your firmware](Firmware-Downgrade) already.**
+
+**11.1.0**: Browserhax has been patched, you MUST have [downgraded your firmware](Firmware-Downgrade) already, then use a [non-browser entrypoint](Homebrew-Launcher-(No-Browser))
 
 If you are using a game for hax because your browser version is incompatible, you will need to enter Homebrew Launcher using it and install menuhax. After installing menuhax, you no longer need the game to complete the rest of the guide.
 

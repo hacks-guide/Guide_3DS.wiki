@@ -1,4 +1,4 @@
-If you are on 11.0.0, you must follow this guide to downgrade your firmware using one of the methods at the bottom of this page to directly dump and restore your NAND.
+If you are on 11.0.0 or 11.1.0, you must follow this guide to downgrade your firmware using one of the methods at the bottom of this page to directly dump and restore your NAND.
 
 Both of these are working implementation of the "FIRM partitions known-plaintext" exploit detailed [here](https://www.3dbrew.org/wiki/3DS_System_Flaws).
 

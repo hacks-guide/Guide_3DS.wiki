@@ -1,6 +1,6 @@
 The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher before the rest of the system starts.
 
-**11.0.0: You MUST have [downgraded your firmware](Firmware-Downgrade) already.**
+**11.0.0 - 11.1.0: You MUST have [downgraded your firmware](Firmware-Downgrade) already.**
 
 #### What you need
 
@@ -22,7 +22,7 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
         + [Ninjhax](http://smealum.github.io/ninjhax2/) *(requires Cubic Ninja)*
         + [oot3dhax](https://github.com/yellows8/oot3dhax) *(requires Ocarina of Time 3D and either a powersaves or another 3DS which has the Homebrew Launcher)*    
     + **KOR**
-        + [stickerhax](https://github.com/yellows8/stickerhax) *(requires Paper Mario: Sticker Star and another 3DS which has the Homebrew Launcher)* 
+        + [stickerhax](https://github.com/yellows8/stickerhax) *(requires Paper Mario: Sticker Star and another 3DS which has the Homebrew Launcher)*
         + [basehaxx](http://mrnbayoh.github.io/basehaxx/) *(requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the Homebrew Launcher)*
 
 ### All versions above 9.2.0 should continue to [9.2.0 Downgrade](9.2.0-Downgrade).
