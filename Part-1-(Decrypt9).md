@@ -14,7 +14,7 @@ Select the specific for the version and region you are using from the chart belo
 
 **BOTH = New 3DS and Old 3DS compatible**    
 **NEW = New 3DS compatible ONLY**    
-**OLD = Old 3DS compatible ONLY**    
+**OLD = Old 3DS and 2DS compatible**    
 
 **ALL = All regions compatible**    
 **EUR = European regions compatible**    
