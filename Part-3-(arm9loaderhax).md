@@ -160,8 +160,6 @@ You can now hold (Start) on boot to launch Hourglass9, an arm9loaderhax safe mul
 
 You can update your arm9loaderhax installation in the future by following the instructions on the [Updating arm9loaderhax](Updating-arm9loaderhax/) page.
 
-To use [NTR CFW](https://github.com/44670/BootNTR/), get `ntr.bin` from the appropriate zip on [this](https://github.com/44670/BootNTR/releases/latest) page and copy it to the root of your SD card, then install `BootNTR.cia` from [this](https://github.com/astronautlevel2/BootNTR/releases/) page.
-
 Keep your `NANDmin.bin` file, it can be restored by Hourglass9 to save you from a brick in the future.
 
 You can remove your NAND backups from `/files9/` as long as you still have them backed up to a safe location.
