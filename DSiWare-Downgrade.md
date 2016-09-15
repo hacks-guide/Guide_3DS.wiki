@@ -1,4 +1,6 @@
-If you are on 11.0.0 or 11.1.0, you must follow this guide to downgrade your NATIVE_FIRM using DSiWare and a second 3DS which has already has a Custom Firmware installed on it in order to dump and restore your NAND.    
+If you are on 11.0.0 or 11.1.0, you must follow this guide to downgrade your NATIVE_FIRM using DSiWare and a second 3DS which has already has a Custom Firmware installed on it in order to dump and restore your NAND.   
+
+**If you are below 11.1.0 on either device, then you should do the ctr-httpwn steps (when prompted) on each device under 11.1.0 to allow you to System Transfer with them.**
 
 This takes advantage of an oversight which allows DSiWare titles to read and write anywhere in NAND.
 
@@ -31,10 +33,11 @@ System Transfers can only be performed once a week.
   + Fieldrunners EUR Region: <a href="https://plailect.github.io/Guide/fieldrunners_eur_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!ho0yyBhB!Rf0qAZ_jxfdDOWBnFfT10Se0uzPhRIqFQg3ybjEBXa8)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdnpCZ09NMGZxaVk))
   + Guitar Rock Tour EUR Region: <a href="https://plailect.github.io/Guide/grtpwn_eur_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!59MUyKTS!6NCe0q1UG5OrFxcJCBnGcUKrfe0PdV9zr9fV2GbXDNg)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDc2pqaGxVaWhoQWM))
   + Legends of Exidia ALL Regions: <a href="https://plailect.github.io/Guide/exidia_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!JslhRIBK!35_qU_mg5tYOOQSoKBQOKUf_WTN-311RsgJC9slduuQ)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3pYbXI4S0pldzQ))
+* The latest release of [ctr-httpwn](https://github.com/yellows8/ctr-httpwn/releases)
 * The latest release of [FBI](https://github.com/Steveice10/FBI/releases/latest)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
 * The release of dgTool corresponding to your version:
-    + 11.0.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.0) 
+    + 11.0.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.0)
     + 11.1.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.1)
 * The firmware zip corresponding to the device and version of **3DS #2**:
     + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!hgtj3QgZ!3wwyZuvUvpvM1wOr1qRAltXGXq3UZEc-sKmxQ5PRlTw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDY1BMVExyMm9BQUE))
@@ -104,11 +107,33 @@ System Transfers can only be performed once a week.
   + If your game has an error about `boot.nds`, **then the exploit has been successful**
   + If your game behaves normally and does not give you this error, then you should stop and figure out what went wrong
 
-##### Section IV - System Transfer
+##### Section IV - ctr-httpwn
+
+**This section is only required for devices under 11.1.0.**
+
+**Do this section on _each_ device under 11.1.0 to allow you to System Transfer with them.**
+
+1. Copy and merge the `3ds` folder from the ctr-httpwn zip to your device's SD card.
+2. Launch the homebrew launcher on the device
+  + If it is the arm9loaderhax installed device, you can do that with [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
+  + If it is the stock-firmware device (under 11.1.0), you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
+    + Ensure menuhax is not installed, or you won't be able to return to Home Menu from the homebrew launcher
+  <!-- + If it is the stock-firmware device (on 11.1.0 or above) , you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) -->
+3. Launch ctr-httpwn
+4. Press (A) to continue
+5. Press (Start) to exit ctr-httpwn
+6. Press (Start) to open the homebrew launcher exit menu
+7. Press (X) to Return to Home Menu (no reboot)
+  + You may get an "Error has occurred" message with the option to continue. This is fine, just hit (A)
+8. Continue to the next section **without rebooting**
+  + The system has been temporarily patched to allow network functions (such as System Transfer) without running the latest system version
+  + Keep in mind that exiting the System Settings will reboot the system
+  + If the system is rebooted, you'll have to re-run ctr-httpwn before System Transfer will work
+
+##### Section V - System Transfer
 
 1. **Backup every file on both 3DS's SD cards to two separate folders on your computer (keep track of which is which)!**
 2. Reinsert each SD card back into their corresponding 3DS
-3. Press (Start) to reboot
 4. If **3DS #2** has a Nintendo Network ID on it, you must format the device using System Settings:
   + Go to the last page of "Other Settings" and select "Format System Memory", then follow all instructions
 5. Read the following:
@@ -119,7 +144,7 @@ System Transfers can only be performed once a week.
   + Make sure neither device's battery dies during the transfer
 6. Go to [this link](http://en-americas-support.nintendo.com/app/answers/detail/a_id/227/) and follow Nintendo's official instructions for System Transferring from one system to another while keeping in mind what you just read
 
-##### Section V - Restoring 3DS #1
+##### Section VI - Restoring 3DS #1
 
 1. On **3DS #1**, complete initial setup
 2. Do one of the following *(or neither if you don't mind **3DS #1's** NNID being nonfunctional)*
@@ -128,7 +153,7 @@ System Transfers can only be performed once a week.
 3. Reboot **3DS #1** while holding Start to launch Hourglass9
 4. Go to SysNAND Backup/Restore and restore SysNAND from `NANDmin.bin`
 
-##### Section VI - Backing up 3DS #2's firmware
+##### Section VII - Backing up 3DS #2's firmware
 
 1. Copy `boot.nds` to the root of **3DS #2's** SD card
 1. Create a folder named `dgTool` on the root of **3DS #2's** SD card if it does not already exist
@@ -146,7 +171,7 @@ System Transfers can only be performed once a week.
 7. Exit dgTool
 8. Put your SD card in your computer, then copy `F0F1_N3DS.bin` or `F0F1_O3DS.bin` (depending on your device) to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong
 
-##### Section VII - Flashing 3DS #2's firmware
+##### Section VIII - Flashing 3DS #2's firmware
 
 1. Launch your DSiWare game on **3DS #2**
 2. Launch dgTool using your DSiWare game
