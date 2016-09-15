@@ -118,7 +118,7 @@ System Transfers can only be performed once a week.
   + If it is the arm9loaderhax installed device, you can do that with [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
   + If it is the stock-firmware device (under 11.1.0), you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
     + Ensure menuhax is not installed, or you won't be able to return to Home Menu from the homebrew launcher
-<!-- comment
+<!--
 + If it is the stock-firmware device (on 11.1.0 or above) , you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
 -->
 3. Launch ctr-httpwn
