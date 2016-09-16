@@ -35,7 +35,7 @@ System Transfers can only be performed once a week.
   + Legends of Exidia ALL Regions: <a href="https://plailect.github.io/Guide/exidia_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!JslhRIBK!35_qU_mg5tYOOQSoKBQOKUf_WTN-311RsgJC9slduuQ)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3pYbXI4S0pldzQ))
 * The latest release of [FBI](https://github.com/Steveice10/FBI/releases/latest)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The release of dgTool corresponding to your version:
+* The release of dgTool corresponding to **3DS #2**'s' version:
   + 11.0.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.0)
   + 11.1.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.1)
 * The firmware zip corresponding to the device and version of **3DS #2**:
@@ -44,9 +44,9 @@ System Transfers can only be performed once a week.
   ~    
   + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!FxVBiD6C!ipsdaJSJPudRlA4g9r7trdyhNbnsdXg--DijbC1dYCs)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDT3B2cjJsbFBhQU0))    
   + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!8scURLDA!CRf_bqo12j4skRAUf6kAUBbw8G_80eSaMsIpCw505tw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaDNWLTVkb2hSb3c))    
-* **If either device is on 11.1.0, you will _also_ need the following**
+* If **3DS #2** is below 11.1.0, you will _also_ need the following
   + The latest release of [ctr-httpwn](https://github.com/yellows8/ctr-httpwn/releases)
-  + If **3DS #2** is on 11.1.0, you will _also_ need the following
+* If **3DS #2** is on 11.1.0, you will _also_ need the following
     + Download a legitimate copy of **Steel Diver: Sub Wars** (the game is free, but any copy of the game not from the eShop will **not** work) on **3DS #1**
     + The latest release of [steelhax](https://vegaroxas.github.io/)
 
