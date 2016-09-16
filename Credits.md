@@ -1,3 +1,5 @@
+**Special thanks to all of [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) for being awesome!**
+
 *If I forgot you here, contact me and I'll add your name.*
 
 + AHP_Person
@@ -35,5 +37,3 @@
 + xy2_
 + yellows8
 + yifan_lu
-
-**Special thanks to all of [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) for being awesome!**
