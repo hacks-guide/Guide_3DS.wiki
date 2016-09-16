@@ -22,8 +22,8 @@ System Transfers can only be performed once a week.
 #### What you need
 
 * Two 3DS systems
-  + **3DS #1**: the 3DS running some kind of custom firmware (arm9loaderhax or some form of EmuNAND/RedNAND)
-  + **3DS #2**: the 3DS on stock firmware  
+  + **3DS #1**: the 3DS running some kind of custom firmware (arm9loaderhax or some form of EmuNAND/RedNAND) *on the latest version*
+  + **3DS #2**: the 3DS on stock firmware *on 11.0.0 or 11.1.0*
 * Purchase one of the following exploitable DSiWare games (a pirated copy of the game will **not** work) on **3DS #1**
   + **Fieldrunners**: Works for **USA + EUR** (never released for JPN)
   + **Legends of Exidia**: Works for **USA + EUR** (JPN title pulled from eShop)
@@ -33,18 +33,22 @@ System Transfers can only be performed once a week.
   + Fieldrunners EUR Region: <a href="https://plailect.github.io/Guide/fieldrunners_eur_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!ho0yyBhB!Rf0qAZ_jxfdDOWBnFfT10Se0uzPhRIqFQg3ybjEBXa8)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdnpCZ09NMGZxaVk))
   + Guitar Rock Tour EUR Region: <a href="https://plailect.github.io/Guide/grtpwn_eur_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!59MUyKTS!6NCe0q1UG5OrFxcJCBnGcUKrfe0PdV9zr9fV2GbXDNg)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDc2pqaGxVaWhoQWM))
   + Legends of Exidia ALL Regions: <a href="https://plailect.github.io/Guide/exidia_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!JslhRIBK!35_qU_mg5tYOOQSoKBQOKUf_WTN-311RsgJC9slduuQ)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3pYbXI4S0pldzQ))
-* The latest release of [ctr-httpwn](https://github.com/yellows8/ctr-httpwn/releases)
 * The latest release of [FBI](https://github.com/Steveice10/FBI/releases/latest)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
 * The release of dgTool corresponding to your version:
-    + 11.0.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.0)
-    + 11.1.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.1)
+  + 11.0.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.0)
+  + 11.1.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.1)
 * The firmware zip corresponding to the device and version of **3DS #2**:
-    + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!hgtj3QgZ!3wwyZuvUvpvM1wOr1qRAltXGXq3UZEc-sKmxQ5PRlTw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDY1BMVExyMm9BQUE))
-    + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!woMgXY7B!3n0p1pG1xdituxRuCWBlEq5J9b3ghPsMihE6T6YvttE)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDWnFHUkpHbzNSc1k))    
-    ~    
-    + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!FxVBiD6C!ipsdaJSJPudRlA4g9r7trdyhNbnsdXg--DijbC1dYCs)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDT3B2cjJsbFBhQU0))    
-    + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!8scURLDA!CRf_bqo12j4skRAUf6kAUBbw8G_80eSaMsIpCw505tw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaDNWLTVkb2hSb3c))    
+  + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!hgtj3QgZ!3wwyZuvUvpvM1wOr1qRAltXGXq3UZEc-sKmxQ5PRlTw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDY1BMVExyMm9BQUE))
+  + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!woMgXY7B!3n0p1pG1xdituxRuCWBlEq5J9b3ghPsMihE6T6YvttE)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDWnFHUkpHbzNSc1k))    
+  ~    
+  + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!FxVBiD6C!ipsdaJSJPudRlA4g9r7trdyhNbnsdXg--DijbC1dYCs)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDT3B2cjJsbFBhQU0))    
+  + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!8scURLDA!CRf_bqo12j4skRAUf6kAUBbw8G_80eSaMsIpCw505tw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaDNWLTVkb2hSb3c))    
+* **If either device is on 11.1.0, you will _also_ need the following**
+  + The latest release of [ctr-httpwn](https://github.com/yellows8/ctr-httpwn/releases)
+  + If **3DS #2** is on 11.1.0, you will _also_ need the following
+    + Download a legitimate copy of **Steel Diver: Sub Wars** (the game is free, but any copy of the game not from the eShop will **not** work) on **3DS #1**
+    + The latest release of [steelhax](https://vegaroxas.github.io/)
 
 #### Instructions
 
@@ -107,13 +111,51 @@ System Transfers can only be performed once a week.
   + If your game has an error about `boot.nds`, **then the exploit has been successful**
   + If your game behaves normally and does not give you this error, then you should stop and figure out what went wrong
 
-##### Section IV - ctr-httpwn
+##### Section IV - steelhax
 
-**This section is only required for devices under 11.1.0.**
+**This section is only required if _3DS #2_ is on 11.1.0.**
 
-**Do this section on _each_ device under 11.1.0 to allow you to System Transfer with them.**
+**This will allow you to enter the homebrew launcher after the System Transfer.**
+
+1. Copy the `steelhax-installer` folder from the steelhax zip to the `/3ds/` folder on **3DS #1's** SD card
+2. Reinsert your SD card into your 3DS
+3. Ensure that **Steel Diver: Sub Wars** does not have any updates installed using System Settings:
+  + Go to "Data Management", then "Nintendo 3DS", then "Downloadable Content"
+  + Select **Steel Diver: Sub Wars**, then select "delete"
+  + Exit the System Settings
+2. Launch **Steel Diver: Sub Wars**
+  + Do not update the game
+3. Press (A) to continue, then create / select a Mii
+4. Exit the game
+2. Launch the homebrew launcher on **3DS #1**
+  + If it is an arm9loaderhax installed device, you can do that with [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
+3. Launch steelhax installer
+4. Press (A) to continue
+5. Press (A) to confirm **Steel Diver: Sub Wars**'s version
+6. Press (A) to confirm **3DS #1's** system version
+7. Press (Start) to exit the installer
+8. Press (Start) to open the homebrew launcher exit menu
+7. Press (X) to Return to Home Menu (no reboot)
+  + You may get an "Error has occurred" message with the option to continue. This is fine, just hit (A)
+9. Launch **Steel Diver: Sub Wars** to test the exploit
+  + Do not update the game
+  + If the save game is corrupted, redo the installation starting with the Mii selection
+    + This can take many tries
+  + If it is successful, the device will boot into the homebrew launcher
+10. Once you are in the homebrew launcher successfully, launch steelhax installer
+11. Press (A) to continue
+12. Press (A) to confirm **Steel Diver: Sub Wars**'s version
+16. This time, change the version to match **3DS #2's** system version
+  + Even though you will be downgrading its firmware, you should still select the version it is on now
+
+##### Section V - ctr-httpwn
+
+**This section is only required if _3DS #2_ is under 11.1.0.**
+
+**This will allow you to system transfer on versions other than the latest.**
 
 1. Copy and merge the `3ds` folder from the ctr-httpwn zip to your device's SD card.
+2. Reinsert your SD card into your 3DS
 2. Launch the homebrew launcher on the device
   + If it is the arm9loaderhax installed device, you can do that with [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
   + If it is the stock-firmware device (under 11.1.0 with browser), you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
@@ -130,7 +172,7 @@ System Transfers can only be performed once a week.
   + Keep in mind that exiting the System Settings will reboot the system
   + If the system is rebooted, you'll have to re-run ctr-httpwn before System Transfer will work
 
-##### Section V - System Transfer
+##### Section VI - System Transfer
 
 1. **Backup every file on both 3DS's SD cards to two separate folders on your computer (keep track of which is which)!**
 2. Reinsert each SD card back into their corresponding 3DS
@@ -144,7 +186,7 @@ System Transfers can only be performed once a week.
   + Make sure neither device's battery dies during the transfer
 6. Go to [this link](http://en-americas-support.nintendo.com/app/answers/detail/a_id/227/) and follow Nintendo's official instructions for System Transferring from one system to another while keeping in mind what you just read
 
-##### Section VI - Restoring 3DS #1
+##### Section VII - Restoring 3DS #1
 
 1. On **3DS #1**, complete initial setup
 2. Do one of the following *(or neither if you don't mind **3DS #1's** NNID being nonfunctional)*
@@ -153,7 +195,7 @@ System Transfers can only be performed once a week.
 3. Reboot **3DS #1** while holding Start to launch Hourglass9
 4. Go to SysNAND Backup/Restore and restore SysNAND from `NANDmin.bin`
 
-##### Section VII - Backing up 3DS #2's firmware
+##### Section VIII - Backing up 3DS #2's firmware
 
 1. Copy `boot.nds` to the root of **3DS #2's** SD card
 1. Create a folder named `dgTool` on the root of **3DS #2's** SD card if it does not already exist
@@ -171,7 +213,7 @@ System Transfers can only be performed once a week.
 7. Exit dgTool
 8. Put your SD card in your computer, then copy `F0F1_N3DS.bin` or `F0F1_O3DS.bin` (depending on your device) to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong
 
-##### Section VIII - Flashing 3DS #2's firmware
+##### Section VIV - Flashing 3DS #2's firmware
 
 1. Launch your DSiWare game on **3DS #2**
 2. Launch dgTool using your DSiWare game
@@ -184,4 +226,8 @@ System Transfers can only be performed once a week.
 
 **3DS #2's** version number will *not* have changed in the settings, but the exploit has worked
 
-You can now continue from either [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) or [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), depending on what the [Part 1 - Decrypt9](Part-1-(Decrypt9)) chart specified for your version.
+You can now continue from either [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) or [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), depending on what the [Part 1 - Decrypt9](Part-1-(Decrypt9)) chart specified for **3DS #2's** version.
+
+**If _3DS #2_ was on 11.1.0 and you did the steelhax steps, you can use it as an entrypoint when you do [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))**
+
+If, once transfered, steelhax only crashes to a black screen on **3DS #2**, [follow this troubleshooting guide](Troubleshooting#ts_steelhax)
