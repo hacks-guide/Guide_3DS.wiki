@@ -14,14 +14,15 @@
 + xy2_ for being pretty cool
 + dukesrg for hosting 2xrsa
 + Raugo for autofirm
-+ s_99 for emotional support
 + Hamcha for Luma3DS Updater
++ s_99 for emotional support
 + Mrrraou for helping with support
 + Al3x_10m for testing ctrnand images
 + felipejfc for the a9lhax web compiler
 + Urbanshadow for fixing my python script
 + TuxSH for CMAC algorithm RE and Luma3DS
 + Syphurith for 8.1.0-0 update server files
++ Frozen_Chen for idea to transfer steelhax
 + yifan_lu for original 8.1.0-0 update info
 + ashinnblunts for first 8.1.0-0 update guide
 + Reboot.ms for the modified autofirm version
@@ -31,6 +32,6 @@
 + coder65535 for original fieldrunners downgrade guide
 + elSeledonio for tip about eShop on Region Changed systems
 + d0k3 for OTPHelper, Decrypt9WIP, Hourglass9, and EmuNAND9
++ Night_Fallen_Wolf for idea to ctr-httpwn the system transfer
 + AuroraWright for Luma3DS and arm9loaderhax implementation work
-
 + all of [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) for being awesome
