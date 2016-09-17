@@ -81,7 +81,7 @@ System Transfers can only be performed once a week.
 6. Copy `FBI_inject_with_banner.app` to the `/files9/` folder on your SD card and reinsert your SD card into your 3DS
 7. Press (B), then go to "SysNAND Backup/Restore", then select the "Health&Safety Inject" option
 8. Press down once to select `FBI_inject_with_banner.app`, then press (A) and confirm to inject
-9. Go to the main menu, then press (Start) to reboot
+9. Press (Start) to reboot
 
 ##### Section III - Installing the save
 
