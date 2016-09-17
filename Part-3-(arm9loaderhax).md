@@ -102,7 +102,7 @@ During this process, we also setup programs such as the following:
 2. Go to "SysNAND Backup/Restore..."
 3. Select "SysNAND Restore (keep a9lh)"
 4. Confirm and restore from `NANDmin.bin`
-5. Go to the main menu, then press (Select) to eject your SD card, then put it in your computer
+5. Press (Select) to eject your SD card, then put it in your computer
 6. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
