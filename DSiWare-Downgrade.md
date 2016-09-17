@@ -35,6 +35,7 @@ System Transfers can only be performed once a week.
   + Legends of Exidia ALL Regions: <a href="https://plailect.github.io/Guide/exidia_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!JslhRIBK!35_qU_mg5tYOOQSoKBQOKUf_WTN-311RsgJC9slduuQ)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3pYbXI4S0pldzQ))
 * The latest release of [FBI](https://github.com/Steveice10/FBI/releases/latest)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
 * The release of dgTool corresponding to **3DS #2**'s' version:
   + 11.0.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.0)
   + 11.1.0 Compatible [Release](https://github.com/Plailect/dgTool/releases/tag/v1.1)
@@ -145,8 +146,9 @@ System Transfers can only be performed once a week.
 10. Once you are in the homebrew launcher successfully, launch steelhax installer
 11. Press (A) to continue
 12. Press (A) to confirm **Steel Diver: Sub Wars**'s version
-16. This time, change the version to match **3DS #2's** system version
+16. This time, change the version to match **3DS #2**'s system version
   + Even though you will be downgrading its firmware, you should still select the version it is on now
+12. Copy _the contents of_ the `starter` folder in `starter.zip` to the root of **3DS #2**'s SD card, then put the SD card back into **3DS #2**
 
 ##### Section V - ctr-httpwn
 
