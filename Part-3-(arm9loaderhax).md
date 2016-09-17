@@ -126,7 +126,7 @@ During this process, we also setup programs such as the following:
 1. Open Hourglass9 from arm9loaderhax by holding (Start) on boot
 2. Go to "SysNAND Backup/Restore", then select the "Health&Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
 3. Press (Select) to eject your SD card, then put it in your computer
-4. Extract Universal Inject Generator, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
+4. Extract Universal Inject Generator, then copy both `hs.app` from the `/files9/` folder on your SD card and `FBI.cia` from the FBI zip to the `input` folder
 5. Double click `go.bat` *(or execute `go.sh` with Terminal on Linux, or double click `Mac_inject_launcher.app` on Mac)*
 6. Copy `FBI_inject_with_banner.app` to the `/files9/` folder on your SD card and reinsert your SD card into your 3DS
 7. Press (B), then go to "SysNAND Backup/Restore", then select the "Health&Safety Inject" option
