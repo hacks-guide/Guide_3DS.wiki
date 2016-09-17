@@ -32,7 +32,7 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
             + **Devices**: New 3DS, Old 3DS, 2DS
             + **Regions**: EUR, JPN, USA
             + **Game Versions**: All
-        + **System Versions**: 9.0.0-X up to and including 11.0.0-X
+        + **System Versions**: 9.0.0-X up to and including 11.1.0-X
     + [basehaxx](http://mrnbayoh.github.io/basehaxx/)
         + **Requires**: *Pokemon Omega Ruby/Alpha Sapphire*
             + **Editions**: Cart
