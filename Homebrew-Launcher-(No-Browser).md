@@ -1,5 +1,3 @@
-The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher before the rest of the system starts.
-
 **11.0.0 - 11.1.0**: You MUST have [downgraded your firmware](Firmware-Downgrade) already.
 
 #### What you need
