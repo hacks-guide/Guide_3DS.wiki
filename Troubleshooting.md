@@ -114,7 +114,7 @@ This is because you selected the wrong version in the steelhax installer.
 3. Test booting Hourglass9
     1. On Luma3DS, hold Start on boot
 4. Try deleting home menu's extdata
-    1. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
+    1. Clear Home Menu's extdata by navigating to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
         + EUR Region: Delete `00000098`
         + JPN Region: Delete `00000082`
         + USA Region: Delete `0000008f`
