@@ -117,6 +117,7 @@ During this process, we also setup programs such as the following:
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
 1. Update your 3DS by going to System Settings, then "Other Settings", then going all the way to the right and using "System Update"
     + **Yes this is safe, stop asking about it.**
+    + If this gives you an error, set your DNS settings to "auto"
     + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 
 ##### Section V - Injecting FBI
