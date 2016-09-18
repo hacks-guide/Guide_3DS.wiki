@@ -140,7 +140,10 @@ System Transfers can only be performed once a week.
   + You may get an "Error has occurred" message with the option to continue. This is fine, just hit (A)
 9. Launch **Steel Diver: Sub Wars** to test the exploit
   + Do not update the game
-  + If the save game is corrupted, redo the installation starting with the Mii selection
+  + The save game may be corrupted
+    + Do not press "ok" to delete the corrupted save data, just exit with the home button
+      + If you do press "ok" by mistake, you will have to recreate the Mii
+    + Redo the installation starting with the homebrew launcher
     + This can take many tries
   + If it is successful, the device will boot into the homebrew launcher
 10. Once you are in the homebrew launcher successfully, launch steelhax installer
