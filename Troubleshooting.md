@@ -129,7 +129,7 @@ This is because you selected the wrong version in the steelhax installer.
     2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
     3. Insert your SD card into your 3DS and power on.
     4. Press (A). Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
-8. If you previously downgraded with Gateway, read [this](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
+8. If you previously downgraded with Gateway, ensure that you are using the latest Luma3DS version (v6.2.3 or higher, at the least)
 9. Try following [9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4.
 10. Ask for help at [#3dshacks on Rizon IRC](https://gate.omicron.pw/).
 
