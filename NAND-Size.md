@@ -40,5 +40,5 @@ Note that a *min size* NAND will always be the smallest possible size for the pu
     + Samsung NAND:    
       1.300.234.240 bytes = 1.21 GiB    
 
-    + Unknown NAND:
+    + Samsung NAND:
       1.954.545.664 bytes = 1.82 GiB
