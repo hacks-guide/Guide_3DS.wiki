@@ -82,7 +82,7 @@ During this process, we also setup programs such as the following:
 2. Use the (A) button and the D-Pad to turn on the following:    
     + "Autoboot SysNAND"
     + "Use SysNAND FIRM if booting with R (A9LH)"
-    + "Show current NAND in System Settings"
+    + "Show NAND or user string in System Settings"
     + "Show GBA boot screen in patched AGB_FIRM"
 3. If you are using a New 3DS, you should *also* enable the following:
     + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
