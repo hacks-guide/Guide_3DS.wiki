@@ -4,6 +4,8 @@
 
 + AHP_Person
 + Al3x_10m
++ aliaspider
++ AngelSL
 + ashinnblunts
 + AuroraWright
 + b1l1s
@@ -13,6 +15,7 @@
 + d0k3
 + dank101
 + dark_samus
++ Dazzozo
 + Delebile
 + DinohScene
 + dukesrg
@@ -22,11 +25,12 @@
 + Gelex
 + Hamcha
 + icecream
++ ihaveamac
 + IngeniousDefault
 + J-D-K
 + MassExplosion123
 + mid-kid
-+ mrnbayoh
++ MrNbaYoh
 + Mrrraou
 + Night_Fallen_Wolf
 + Normmatt
@@ -36,6 +40,7 @@
 + Reboot.ms
 + s_99
 + Shadowtrance
++ shinyquagsire23
 + smealum
 + Steveice10
 + Syphurith
@@ -43,6 +48,7 @@
 + Urbanshadow
 + Vappy
 + vegaroxas
++ WulfyStylez
 + xy2_
 + yellows8
 + yifan_lu
