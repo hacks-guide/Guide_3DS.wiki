@@ -33,6 +33,7 @@ System Transfers can only be performed once a week.
   + **Fieldrunners EUR Region**: <a href="https://plailect.github.io/Guide/fieldrunners_eur_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!ho0yyBhB!Rf0qAZ_jxfdDOWBnFfT10Se0uzPhRIqFQg3ybjEBXa8)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdnpCZ09NMGZxaVk))
   + **Guitar Rock Tour EUR Region**: <a href="https://plailect.github.io/Guide/grtpwn_eur_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!59MUyKTS!6NCe0q1UG5OrFxcJCBnGcUKrfe0PdV9zr9fV2GbXDNg)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDc2pqaGxVaWhoQWM))
   + **Legends of Exidia ALL Regions**: <a href="https://plailect.github.io/Guide/exidia_save.torrent" target="_blank">`public.sav`</a> ([mirror](https://mega.nz/#!JslhRIBK!35_qU_mg5tYOOQSoKBQOKUf_WTN-311RsgJC9slduuQ)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3pYbXI4S0pldzQ))
+* The latest release of [3DSident](https://github.com/joel16/3DSident/releases/latest)
 * The latest release of [FBI](https://github.com/Steveice10/FBI/releases/latest)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
 * The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
@@ -159,12 +160,12 @@ System Transfers can only be performed once a week.
 
 **This will allow you to system transfer on versions other than the latest.**
 
-1. Copy and merge the `3ds` folder from the ctr-httpwn zip to your device's SD card.
+1. Copy and merge the `3ds` folder from the ctr-httpwn zip to your device's SD card
 2. Reinsert your SD card into your 3DS
 2. Launch the homebrew launcher on the device
-  + If it is the arm9loaderhax installed device, you can do that with [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
-  + If it is the stock-firmware device (under 11.1.0 with browser), you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
-  + If it is the stock-firmware device (under 11.1.0 without browser), you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
+  + If it is **3DS #1**, you can do that with [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
+  + If it is **3DS #2** (under 11.1.0 with browser), you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
+  + If it is **3DS #2** (under 11.1.0 without browser), you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
   + **Ensure menuhax is not installed, or you won't be able to return to Home Menu from the homebrew launcher**
 3. Launch ctr-httpwn
 4. Press (A) to continue
@@ -229,7 +230,21 @@ System Transfers can only be performed once a week.
 4. Exit dgTool
 5. Reboot
 
-**3DS #2's** version number will *not* have changed in the settings, but the exploit has worked
+##### Section X - Exploit verification
+
+1. Copy and merge the `3ds` folder from the 3DSident zip to **3DS #2**'s SD card
+2. Reinsert your SD card into **3DS #2**
+3. Launch the homebrew launcher on **3DS #2**
+  + If **3DS #2** is under 11.1.0 with browser, you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
+  + If **3DS #2** is under 11.1.0 without browser, you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
+  + If **3DS #2** is on 11.1.0 with or without browser, you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
+4. Launch 3DSident
+5. Verify that the following:
+  + **Kernel version**: 2.50-11
+  + **FIRM version**: 2.50-11
+  + If either of these do not display the versions above, something has gone wrong and you should try again from the beginning
+
+**3DS #2's** version number will *not* have changed in the settings.
 
 You can now continue from either [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) or [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), depending on what the [Part 1 - Decrypt9](Part-1-(Decrypt9)) chart specified for **3DS #2's** version.
 
