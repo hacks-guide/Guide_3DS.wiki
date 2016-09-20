@@ -95,20 +95,20 @@ System Transfers can only be performed once a week.
 5. Press (B) to get back to the main menu
 6. Navigate to `TWL NAND` -> `title` -> `00030004`
 7. Navigate to the folder for your game and region:
-  + Fieldrunners USA Region: `4b464445` -> `data`
-  + Fieldrunners EUR Region: `4b464456` -> `data`
-  + Legends of Exidia USA Region: `4b4c4545` -> `data`
-  + Legends of Exidia EUR Region: `4b4c4556` -> `data`
-  + Guitar Rock Tour EUR Region: `4b475256` -> `data`
+  + **Fieldrunners USA Region**: `4b464445` -> `data`
+  + **Fieldrunners EUR Region**: `4b464456` -> `data`
+  + **Legends of Exidia USA Region**: `4b4c4545` -> `data`
+  + **Legends of Exidia EUR Region**: `4b4c4556` -> `data`
+  + **Guitar Rock Tour EUR Region**: `4b475256` -> `data`
 8. Press (A) on the existing `public.sav` and delete it
 9. Press (A) on the current directory and paste `public.sav`
 10. Press (B) to get back to the main menu
 11. Press (Start) to exit
 3. Launch your DSiWare game on **3DS #1**
 4. Test if the save is functional
-  + Fieldrunners: Touch the 'Scores' button at the main menu
-  + Legends of Exidia: After pressing (A) or (Start) at the two title screens, select the first save slot and press continue
-  + Guitar Rock Tour: Scroll down and go to High-Scores -> Drums -> Easy
+  + **Fieldrunners**: Touch the 'Scores' button at the main menu
+  + **Legends of Exidia**: After pressing (A) or (Start) at the two title screens, select the first save slot and press continue
+  + **Guitar Rock Tour**: Scroll down and go to High-Scores -> Drums -> Easy
   + If your game has an error about `boot.nds`, **then the exploit has been successful**
   + If your game behaves normally and does not give you this error, then you should stop and figure out what went wrong
 
