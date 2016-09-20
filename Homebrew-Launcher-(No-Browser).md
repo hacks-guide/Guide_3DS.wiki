@@ -67,7 +67,7 @@
             + **Devices**: New 3DS, Old 3DS, 2DS
             + **Regions**: EUR, JPN, USA
             + **Game Versions**: All
-        + **System Versions**: 9.0.0-X up to and including 10.7.0-X
+        + **System Versions**: 9.0.0-X up to and including 11.1.0-X
     + [oot3dhax](https://github.com/yellows8/oot3dhax)
         + **Requires**: *Ocarina of Time 3D*
             + **Editions**: Cart
