@@ -94,6 +94,14 @@ This is because you selected the wrong version in the steelhax installer.
     2. Take out the SD card.
     3. Power on the 3DS.
     4. When the home menu appears, reinsert your SD card.
+    5. If this worked, you should clear Home Menu's extdata by navigating to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
+        + EUR Region: Delete `00000098`
+        + JPN Region: Delete `00000082`
+        + USA Region: Delete `0000008f`
+        + CHN Region: Delete `000000A1`
+        + KOR Region: Delete `000000A9`
+        + TWN Region: Delete `000000B1`
+1. Try booting without any cartridges inserted (including flashcarts)
 2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND.
 3. Try booting into recovery mode and updating your system.    
     *This probably will not work for an Old 3DS downgraded to 2.1.0*    
@@ -121,6 +129,7 @@ This is because you selected the wrong version in the steelhax installer.
         + CHN Region: Delete `000000A1`
         + KOR Region: Delete `000000A9`
         + TWN Region: Delete `000000B1`
+5. Try booting without any cartridges inserted (including flashcarts)
 5. If you did **not** start Part 1 with a NAND between 4.0.0 and 4.5.0, make sure you do not have a `firmware.bin` file in `/luma/`
 6. If you started Part 1 with a firmware between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
     + Old 3DS: [`firmware.bin`](https://plailect.github.io/Guide/o3ds_firmware.torrent) ([mirror](https://mega.nz/#!x10nBDYD!1vtMEQw_1R5-1ezzETAqJGoSVXtROldh-809RE9-zR4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDeU1NbWtlUURLWGs))
