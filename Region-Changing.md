@@ -19,7 +19,7 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 ~
   +    <a href="https://plailect.github.io/Guide/9.2.0-20E_ctrtransfer_o3ds.torrent" target="_blank">Old 3DS or 2DS 9.2.0 - EUR - ctrtransfer</a> ([mirror](https://mega.nz/#!dt1j1abR!-DXxty0Ca9ERXMM_5WPIu9bOkdy3DP1A96VrIxW0FjQ)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDblQ1ZXNZcXkzLWM))    
   +    <a href="https://plailect.github.io/Guide/9.2.0-20J_ctrtransfer_o3ds.torrent" target="_blank">Old 3DS or 2DS 9.2.0 - JPN - ctrtransfer</a> ([mirror](https://mega.nz/#!4p1xVDyZ!VITvzSRRdUfdsgg_t00LSut9ItAB_mEqxeTqk8NgBPM)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdEQ5NmNUclFsdTQ))    
-  +    <a href="https://plailect.github.io/Guide/9.2.0-20U_ctrtransfer_o3ds.torrent" target="_blank">Old 3DS or 2DS 9.2.0 - USA - ctrtransfer</a> ([mirror](https://mega.nz/#!k8lkjYIR!Bf2CMM4iP1VuNwWaCMnl8WvJFNkX2pQ3H4J_5P_tDDA)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDYW1tbUhtblBBdVU))
+  +    <a href="https://plailect.github.io/Guide/9.2.0-20U_ctrtransfer_o3ds.torrent" target="_blank">Old 3DS or 2DS 9.2.0 - USA - ctrtransfer</a> ([mirror](https://mega.nz/#!k8lkjYIR!Bf2CMM4iP1VuNwWaCMnl8WvJFNkX2pQ3H4J_5P_tDDA)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDYW1tbUhtblBBdVU))_
 
 #### Instructions
 
@@ -31,7 +31,18 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 2. Copy `Decrypt9WIP.bin` to the `/luma/payloads/` folder on your SD card and rename `Decrypt9WIP.bin` to `x_Decrypt9WIP.bin`
 3. Copy the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the ctrtransfer zip to the `/files9/` folder on your SD card
 4. Reinsert your SD card into your 3DS
+
+##### Section II - Backup tickets
+
 5. Open Decrypt9 from arm9loaderhax by holding (X) during boot
+6. Go to "Ticket/Titlekey Options", then select "Ticket Dump (SysNAND)"
+7. Press (Select) to eject your SD card, then put it in your computer
+8. Delete all `.tik` files in the `/files9/` folder that **do not** start with "00-"
+9. Leave all the `.tik` files that do start with "00-" in the folder
+10. Reinsert your SD card into your 3DS, then press (B)
+
+##### Section III - ctrtransfer
+
 6. Go to "SysNAND Options", then "CTRNAND Transfer", then "Auto CTRNAND Transfer"
 7. Select the 9.2.0 ctrtransfer image when prompted by pressing (A)
 8. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
@@ -41,7 +52,7 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 12. Delete the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the `/files9/` folder on your SD card after copying it
 13. Reinsert your SD card into your 3DS
 
-##### Section II - Editing SecureInfo
+##### Section IV - Editing SecureInfo
 
 1. Press (Start) then hold (Up) to reboot into arm9loaderhax GodMode9
 **(Be VERY careful with this tool, it can brick you if you misuse it, even with arm9loaderhax installed!)**
@@ -66,10 +77,14 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 17. You should see both a `SecureInfo_A` and `SecureInfo_C` if everything was done properly. (`SecureInfo_C` is used in place of `SecureInfo_A` when using Luma3DS if it detects the file on boot)
 18. Press Start to reboot
 
-##### Section III - Region Settings
+##### Section V - Region settings
 
 1. Open the System Settings
 2. Go to "Other Settings", "Profile", then "Region Settings"
 3. Select a country from the region you switched to
 4. If prompted, you do not need to set a state
 5. Update your region changed CFW SysNAND to the latest version
+
+##### Section VI - Restoring tickets
+
+1.
