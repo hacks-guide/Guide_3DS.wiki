@@ -32,6 +32,8 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 3. Copy the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the ctrtransfer zip to the `/files9/` folder on your SD card
 4. Reinsert your SD card into your 3DS
 
+<!---
+
 ##### Section II - Backup tickets
 
 5. Open Decrypt9 from arm9loaderhax by holding (X) during boot
@@ -41,8 +43,11 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 9. Leave all the `.tik` files that do start with "00-" in the folder
 10. Reinsert your SD card into your 3DS, then press (B)
 
-##### Section III - ctrtransfer
+--->
 
+##### Section II - ctrtransfer
+
+5. Open Decrypt9 from arm9loaderhax by holding (X) during boot
 6. Go to "SysNAND Options", then "CTRNAND Transfer", then "Auto CTRNAND Transfer"
 7. Select the 9.2.0 ctrtransfer image when prompted by pressing (A)
 8. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
@@ -52,7 +57,7 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 12. Delete the 9.2.0 ctrtransfer image `.bin` and `.bin.sha` from the `/files9/` folder on your SD card after copying it
 13. Reinsert your SD card into your 3DS
 
-##### Section IV - Editing SecureInfo
+##### Section III - Editing SecureInfo
 
 1. Press (Start) then hold (Up) to reboot into arm9loaderhax GodMode9
 **(Be VERY careful with this tool, it can brick you if you misuse it, even with arm9loaderhax installed!)**
@@ -77,14 +82,10 @@ After this process, only Old 3DSs and **New 3DSs which have never accessed the e
 17. You should see both a `SecureInfo_A` and `SecureInfo_C` if everything was done properly. (`SecureInfo_C` is used in place of `SecureInfo_A` when using Luma3DS if it detects the file on boot)
 18. Press Start to reboot
 
-##### Section V - Region settings
+##### Section IV - Region settings
 
 1. Open the System Settings
 2. Go to "Other Settings", "Profile", then "Region Settings"
 3. Select a country from the region you switched to
 4. If prompted, you do not need to set a state
 5. Update your region changed CFW SysNAND to the latest version
-
-##### Section VI - Restoring tickets
-
-1.

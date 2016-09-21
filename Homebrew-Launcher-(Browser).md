@@ -9,7 +9,7 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
 **10.7.0 - 11.0.0**: Skip changing the date and time and initializing savedata in the beginning.
 
 **10.7.0 - 11.0.0**: Block the browser version check
-  + **Set your primary DNS to `107.211.140.065` before launching the browser so as not to trigger the browser version check.**
+  + **Set your primary DNS to `104.236.072.203` before launching the browser so as not to trigger the browser version check.**
   + If on this browser version, you ever receive a message to update your browser, it is because your browser has detected it is not running the latest version.
   + Once this message appears for the first time, it is impossible to get rid of it so you must use a [non-browser entrypoint](Homebrew-Launcher-(No-Browser)).
 
