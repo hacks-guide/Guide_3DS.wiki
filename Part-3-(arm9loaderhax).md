@@ -85,8 +85,12 @@ During this process, we also setup programs such as the following:
     + "Use SysNAND FIRM if booting with R (A9LH)"
     + "Show NAND or user string in System Settings"
     + "Show GBA boot screen in patched AGB_FIRM"
+        + This may cause crashes for some injected GBA Virtual Consoles
+        + If some games do not work properly, disable this option and try again 
 3. If you are using a New 3DS, you should *also* enable the following:
     + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
+        + This will increase framerates in many games, but may cause instability in others
+        + If some games do not work properly, disable this option and try again
 4. Press Start to save and reboot
     + If it freezes, hold the power button until it shuts down, then continue with the instructions
 5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" on *New 3DS* is normal (*New 3DS* Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
