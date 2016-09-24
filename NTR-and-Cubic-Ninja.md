@@ -3,6 +3,7 @@
 #### What you need
 
 * [JPN Cubic Ninja](https://www.amazon.com/dp/B004QL7M0A)
+* The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
 * The latest release of [Decrypt9WIP9](https://github.com/d0k3/Decrypt9WIP/releases/latest)
 * <a href="https://plailect.github.io/Guide/3ds-private-update-server.torrent" target="_blank">`3ds-private-update-server.zip`</a> ([mirror](https://mega.nz/#!pgESgZYB!7ijunOSRA3kLF4BUOptrU6etNhuSHOddUvv1gCmdcAU)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDUmFNaUVFQVBtQzQ))
 * [WAMPSERVER (PHP 5.5) 2.5](http://www.wampserver.com/en/#download-wrapper)
@@ -29,7 +30,8 @@
 10. Use the command "ipconfig" in CMD to get your computer's IPv4 Address, you will need it soon
 11. Copy `ntr.bin` to the root of your SD card
 12. Create a folder named `files9` on the root of your SD card if it does not already exist
-13. Copy and merge the `3ds` folder from the Decrypt9WIP zip to root of your SD card
+1. Copy _the contents of_ the `starter` folder in `starter.zip` to the root of your SD card, then put the SD card back into your 3DS
+2. Copy the `Decrypt9WIP` folder from the Decrypt9WIP zip to `/3ds/` on your SD card
 
 ##### Section II - Updating
 
