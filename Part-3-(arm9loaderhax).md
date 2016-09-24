@@ -81,15 +81,15 @@ During this process, we also setup programs such as the following:
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)   
     + If you boot to SafeA9LHInstaller, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh)
 2. Use the (A) button and the D-Pad to turn on the following:    
-    + "Autoboot SysNAND"
-    + "Use SysNAND FIRM if booting with R (A9LH)"
-    + "Show NAND or user string in System Settings"
-    + "Show GBA boot screen in patched AGB_FIRM"
+    + **"Autoboot SysNAND"**
+    + **"Use SysNAND FIRM if booting with R (A9LH)"**
+    + **"Show NAND or user string in System Settings"**
+    + **"Show GBA boot screen in patched AGB_FIRM"**
         + This may cause crashes for some injected GBA Virtual Consoles
         + If some games do not work properly, disable this option and try again 
-3. If you are using a New 3DS, you should *also* enable the following:
-    + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
-        + This will increase framerates in many games, but may cause instability in others
+3. If you are using a **New 3DS**, you should *also* enable the following:
+    + **"New 3DS CPU" to "Clock+L2(x)"**
+        + This will increase the framerate of many games, but may cause instability in others
         + If some games do not work properly, disable this option and try again
 4. Press Start to save and reboot
     + If it freezes, hold the power button until it shuts down, then continue with the instructions
