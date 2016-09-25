@@ -6,8 +6,6 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
 
 **9.9.0 - 10.6.0**: Follow this guide as written.
 
-**10.7.0 - 11.1.0**: Use a [non-browser entrypoint](Homebrew-Launcher-(No-Browser))
-
 If you are using a game for hax because your browser version is incompatible, you will need to enter Homebrew Launcher using it and install menuhax. After installing menuhax, you no longer need the game to complete the rest of the guide.
 
 #### What you need
