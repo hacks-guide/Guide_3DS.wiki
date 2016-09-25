@@ -4,10 +4,6 @@ The Homebrew Launcher has many different entrypoints, or methods of launching. T
 
 **9.0.0 - 9.8.0**: Skip changing the date and time and initializing savedata in the beginning.
 
-**9.9.0 - 10.6.0**: Follow this guide as written.
-
-If you are using a game for hax because your browser version is incompatible, you will need to enter Homebrew Launcher using it and install menuhax. After installing menuhax, you no longer need the game to complete the rest of the guide.
-
 #### What you need
 
 + The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
