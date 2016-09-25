@@ -56,16 +56,16 @@ System Transfers can only be performed once a week.
 
 ##### Section I - Prep Work
 
-1. Create a folder named `files9` on the root of **3DS #1's** SD card if it does not already exist
+1. Create a folder named `files9` on the root of **3DS #1**'s SD card if it does not already exist
 2. **Use a [save manager](https://github.com/J-D-K/JKSM/releases/latest) to backup any saves you care about on 3DS #2 (it will be formatted!)**
-3. Copy `public.sav` to the root of **3DS #1's** SD card
+3. Copy `public.sav` to the root of **3DS #1**'s SD card
 4. On **3DS #1**, hold Start on boot to launch Hourglass9
 5. If you do not have `NANDmin.bin` or `NAND.bin` on your computer from Part 2 already, do the following:    
   + Go to SysNAND Options, then SysNAND Backup/Restore, then backup **(min size)** SysNAND to `NAND.bin`
   + Press (Select) on the main menu to eject your SD card, then put it in your computer
   + Copy `NAND.bin` and `NAND.bin.sha` from the `/files9/` folder on your SD card to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](NAND-Size) page; if it does not, you should delete it and make a new one!)**
-6. Press (Select) on the main menu to eject **3DS #1's** SD card, then put it in your computer
-7. Put **3DS #2's** SD card into your computer
+6. Press (Select) on the main menu to eject **3DS #1**'s SD card, then put it in your computer
+7. Put **3DS #2**'s SD card into your computer
 8. **Backup every file on both 3DS's SD cards to two separate folders on your computer (keep track of which is which)!**
 9. Reinsert each SD card back into their corresponding 3DS
 10. Press (Start) to reboot
@@ -119,7 +119,7 @@ System Transfers can only be performed once a week.
 
 **This will allow you to enter the homebrew launcher after the System Transfer.**
 
-1. Copy the `steelhax-installer` folder from the steelhax zip to the `/3ds/` folder on **3DS #1's** SD card
+1. Copy the `steelhax-installer` folder from the steelhax zip to the `/3ds/` folder on **3DS #1**'s SD card
 2. Reinsert your SD card into your 3DS
 3. Ensure that **Steel Diver: Sub Wars** does not have any updates installed using System Settings:
   + Go to "Data Management", then "Nintendo 3DS", then "Downloadable Content"
@@ -134,7 +134,7 @@ System Transfers can only be performed once a week.
 3. Launch steelhax installer
 4. Press (A) to continue
 5. Press (A) to confirm **Steel Diver: Sub Wars**'s version
-6. Press (A) to confirm **3DS #1's** system version
+6. Press (A) to confirm **3DS #1**'s system version
 7. Press (Start) to exit the installer
 8. Press (Start) to open the homebrew launcher exit menu
 7. Press (X) to Return to Home Menu (no reboot)
@@ -160,21 +160,18 @@ System Transfers can only be performed once a week.
 
 **This will allow you to system transfer on versions other than the latest.**
 
-1. Copy and merge the `3ds` folder from the ctr-httpwn zip to your device's SD card
-2. Reinsert your SD card into your 3DS
-2. Launch the homebrew launcher on the device
-  + If it is **3DS #1**, you can do that with [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
-  + If it is **3DS #2** (under 11.1.0 with browser), you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
-  + If it is **3DS #2** (under 11.1.0 without browser), you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
+1. Copy and merge the `3ds` folder from the ctr-httpwn zip to **3DS #2**'s SD card
+2. Reinsert your SD card into **3DS #2**
+2. Launch the homebrew launcher on the device using [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
   + **Ensure menuhax is not installed, or you won't be able to return to Home Menu from the homebrew launcher**
-3. Launch ctr-httpwn
+3. Launch ctr-httpwn on **3DS #2**
 4. Press (A) to continue
 5. Press (Start) to exit ctr-httpwn
 6. Press (Start) to open the homebrew launcher exit menu
 7. Press (X) to Return to Home Menu (no reboot)
   + You may get an "Error has occurred" message with the option to continue. This is fine, just hit (A)
 8. Continue to the next section **without rebooting**
-  + The system has been temporarily patched to allow network functions (such as System Transfer) without running the latest system version
+  + **3DS #2** has been temporarily patched to allow network functions (such as System Transfer) without running the latest system version
   + Keep in mind that exiting the System Settings will reboot the system
   + If the system is rebooted, you'll have to re-run ctr-httpwn before System Transfer will work
 
@@ -195,7 +192,7 @@ System Transfers can only be performed once a week.
 ##### Section VII - Restoring 3DS #1
 
 1. On **3DS #1**, complete initial setup
-2. Do one of the following *(or neither if you don't mind **3DS #1's** NNID being nonfunctional)*
+2. Do one of the following *(or neither if you don't mind **3DS #1**'s NNID being nonfunctional)*
     + Do the rest of the sections and then the full guide on **3DS #2**, then wait one week, then System Transfer from **3DS #2** back to **3DS #1** *(remember you cannot transfer back from a New 3DS to an Old 3DS)*
     + Go to the settings and attempt sign back into your initial NNID, then call Nintendo and ask about the error you get
 3. Reboot **3DS #1** while holding Start to launch Hourglass9
@@ -203,16 +200,16 @@ System Transfers can only be performed once a week.
 
 ##### Section VIII - Backing up 3DS #2's firmware
 
-1. Copy `boot.nds` to the root of **3DS #2's** SD card
-1. Create a folder named `dgTool` on the root of **3DS #2's** SD card if it does not already exist
-3. Copy the contents of the firmware zip to the `dgTool` folder on the root of **3DS #2's** SD card
+1. Copy `boot.nds` to the root of **3DS #2**'s SD card
+1. Create a folder named `dgTool` on the root of **3DS #2**'s SD card if it does not already exist
+3. Copy the contents of the firmware zip to the `dgTool` folder on the root of **3DS #2**'s SD card
 3. Launch your DSiWare game on **3DS #2**
 4. Launch dgTool using your DSiWare game
   + Fieldrunners: Touch the 'Scores' button at the main menu
   + Legends of Exidia: After pressing (A) or (Start) at the two title screens, select the first save slot and press continue
   + Guitar Rock Tour: Scroll down and go to High-Scores -> Drums -> Easy
   + If your game does not have the hacked save file installed, [follow this troubleshooting guide](Troubleshooting#ts_dsiware)
-5. Use dgTool to backup **3DS #2's** firmware
+5. Use dgTool to backup **3DS #2**'s firmware
   + New 3DS: select "Dump F0F1_N3DS.bin"
   + Old 3DS: select "Dump F0F1_O3DS.bin"
 6. Make note of the firmware backup's location
@@ -234,19 +231,16 @@ System Transfers can only be performed once a week.
 
 1. Copy and merge the `3ds` folder from the 3DSident zip to **3DS #2**'s SD card
 2. Reinsert your SD card into **3DS #2**
-3. Launch the homebrew launcher on **3DS #2**
-  + If **3DS #2** is under 11.1.0 with browser, you should use [browserhax](https://yls8.mtheall.com/3dsbrowserhax.php)
-  + If **3DS #2** is under 11.1.0 without browser, you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
-  + If **3DS #2** is on 11.1.0 with or without browser, you should use [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
+3. Launch the homebrew launcher on **3DS #2** using [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))
 4. Launch 3DSident
 5. Verify that the following:
   + **Kernel version**: 2.50-11
   + **FIRM version**: 2.50-11
   + If either of these do not display the versions above, something has gone wrong and you should try again from the beginning
 
-**3DS #2's** version number will *not* have changed in the settings.
+**3DS #2**'s version number will *not* have changed in the settings.
 
-You can now continue from either [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) or [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), depending on what the [Part 1 - Decrypt9](Part-1-(Decrypt9)) chart specified for **3DS #2's** version.
+You can now continue from either [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) or [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), depending on what the [Part 1 - Decrypt9](Part-1-(Decrypt9)) chart specified for **3DS #2**'s version.
 
 **If _3DS #2_ was on 11.1.0 and you did the steelhax steps, you can use it as an entrypoint when you do [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))**
 
