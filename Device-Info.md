@@ -2,6 +2,8 @@ This page is to help new users differentiate between the different 3DS devices.
 
 The colors may vary, but note the button placement and features of each device carefully.
 
+**The 2DS is essentially identical to the Old 3DS in terms of software. Any steps which say "Old 3DS" also apply to 2DS.**
+
 ##New 3DS
 
 ![New 3DS](http://i.imgur.com/bXA6a3Im.jpg)
