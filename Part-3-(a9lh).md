@@ -25,7 +25,7 @@ During this process, we also setup programs such as the following:
 
 #### What you need
 
-* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">`data_input_v2.zip`</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/data_input_v3.torrent" target="_blank">`data_input_v3.zip`</a> ([mirror](https://mega.nz/#!9otC0Ara!W67hQRZGLGvsbSQjYUgWb-2NoD0Lv9ITe0fL87wyMnA)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdFhBeTFadGhfMzA))
 * <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">`aeskeydb.bin`</a> ([mirror](https://mega.nz/#!gkNADb7S!5SJsgqOUZzRtZ1H8o8tipRQttwq_UNcVxa-hr7CROjM)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRW9ycGtrbEN6aWc))
 * The release of SafeA9LHInstaller corresponding to your device:
   + New 3DS Compatible [Release](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.5)
@@ -53,7 +53,7 @@ During this process, we also setup programs such as the following:
   + This will include a brand new `3ds` folder to replace the one you just deleted
 5. **Copy the contents of the SafeA9LHInstaller zip to the root of your SD card**
 5. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card. If you do not have this backup, keep reading, there are instructions in Section IV for you to follow.
-6. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
+6. Copy the `a9lh` folder from `data_input_v3.zip` to the root of your SD Card
 7. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
 9. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the `/cias/` folder on your SD card
 10. Copy `lumaupdater.cia` from the Luma3DS Updater zip to the `/cias/` folder on your SD card

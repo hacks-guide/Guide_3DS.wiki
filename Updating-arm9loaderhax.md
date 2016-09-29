@@ -10,7 +10,7 @@ These steps will also update your various payloads and the AES key database.
 
 #### What you need
 
-* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">`data_input_v2.zip`</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/data_input_v3.torrent" target="_blank">`data_input_v3.zip`</a> ([mirror](https://mega.nz/#!9otC0Ara!W67hQRZGLGvsbSQjYUgWb-2NoD0Lv9ITe0fL87wyMnA)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdFhBeTFadGhfMzA))
 * <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">`aeskeydb.bin`</a> ([mirror](https://mega.nz/#!gkNADb7S!5SJsgqOUZzRtZ1H8o8tipRQttwq_UNcVxa-hr7CROjM)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRW9ycGtrbEN6aWc))
 * The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest)
 * The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/latest)
@@ -25,7 +25,7 @@ These steps will also update your various payloads and the AES key database.
 3. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
 5. Copy `arm9loaderhax.bin` from the SafeA9LHInstaller zip to the `/luma/payloads` folder on your SD card
 6. Rename `arm9loaderhax.bin` in `/luma/payloads` to `down_safea9lhinstaller.bin`
-7. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
+7. Copy the `a9lh` folder from `data_input_v3.zip` to the root of your SD Card
 8. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
 9. Reinsert your SD card into your 3DS
 10. Boot the device while holding D-Pad down
