@@ -6,7 +6,7 @@ If you are on 11.0.0 or 11.1.0, you must follow this guide to downgrade your NAT
 
 This is a currently working implementation of the "FIRM partitions known-plaintext" exploit detailed [here](https://www.3dbrew.org/wiki/3DS_System_Flaws).
 
-This will work on both a New and Old 3DS.
+This will work on New 3DS, Old 3DS, and 2DS.
 
 #### What you need
 
@@ -15,10 +15,10 @@ This will work on both a New and Old 3DS.
 * The latest release of [3DSident](https://github.com/joel16/3DSident/releases/latest)
 * The firmware zip corresponding to your device and version:
     + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!hgtj3QgZ!3wwyZuvUvpvM1wOr1qRAltXGXq3UZEc-sKmxQ5PRlTw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDY1BMVExyMm9BQUE))
-    + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!woMgXY7B!3n0p1pG1xdituxRuCWBlEq5J9b3ghPsMihE6T6YvttE)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDWnFHUkpHbzNSc1k))    
+    + <a href="https://plailect.github.io/Guide/11.0.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS or 2DS 11.0.0 to 10.4.0</a> ([mirror](https://mega.nz/#!woMgXY7B!3n0p1pG1xdituxRuCWBlEq5J9b3ghPsMihE6T6YvttE)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDWnFHUkpHbzNSc1k))    
     ~    
     + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_n3ds.torrent" target="_blank">New 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!FxVBiD6C!ipsdaJSJPudRlA4g9r7trdyhNbnsdXg--DijbC1dYCs)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDT3B2cjJsbFBhQU0))    
-    + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!8scURLDA!CRf_bqo12j4skRAUf6kAUBbw8G_80eSaMsIpCw505tw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaDNWLTVkb2hSb3c))    
+    + <a href="https://plailect.github.io/Guide/11.1.0_to_10.4.0_o3ds.torrent" target="_blank">Old 3DS or 2DS 11.1.0 to 10.4.0</a> ([mirror](https://mega.nz/#!8scURLDA!CRf_bqo12j4skRAUf6kAUBbw8G_80eSaMsIpCw505tw)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaDNWLTVkb2hSb3c))    
 
 #### Instructions
 
@@ -48,4 +48,4 @@ This will work on both a New and Old 3DS.
 
 Your version number will *not* have changed in the settings.
 
-You can now continue from either [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) or [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), depending on what the [Part 1 - Decrypt9](Part-1-(Decrypt9)) chart specified for your version.
+Continue from [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)).

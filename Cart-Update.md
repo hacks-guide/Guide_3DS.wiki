@@ -16,4 +16,4 @@ If you have already hacked your 3DS before and have a RedNAND based CFW setup, t
 
 This will **not** update the browser in your system or install a browser if you have none. This will **only** update the actual system version *(for example, 2.1.0-0 -> 6.0.0-0)*. The last number *(the -0)* will **not** change.
 
-You can now continue from [Part 1 (Decrypt9)](Part-1-(Decrypt9)).
+Continue from [Part 1 - arm9](Part-1-(arm9)).

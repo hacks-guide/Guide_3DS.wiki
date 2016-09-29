@@ -1,9 +1,6 @@
 + <a name="faq_latestfw" />**Q:** *I am on the latest firmware version, is my device hackable?*    
   **A:** Yes, but only by [downgrading its firmware](Firmware-Downgrade/) (see [this](https://www.reddit.com/r/3dshacks/comments/4iry4s/)).
 
-+ <a name="faq_n3ds" />**Q:** *Do I have to do anything different for New 3DS vs and Old 3DS or 2DS?*    
-  **A:** All device models are done in the same way with the software used autodetecting which device you have
-
 + <a name="faq_updatecfw" />**Q:** *How do I update Luma3DS?*    
   **A:** Use Luma3DS Updater
 
@@ -21,15 +18,6 @@
 
 + <a name="faq_risky" />**Q:** *How risky is hacking my console?*    
   **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.
-
-+ <a name="faq_piracy" />**Q:** *Can I pirate games with this?*    
-  **A:** [Yes](https://github.com/Cruel/freeShop/releases/latest). Do not ask me any further questions related to piracy than are answered here, there are plenty of other resources for that.
-
-+ <a name="faq_piracy_online" />**Q:** *Can I play online with pirated games without getting banned?*    
-  **A:** If you installed the CIA file, you won't get banned. If you are using a flashcart, you might be.
-
-+ <a name="faq_piracy_header" />**Q:** *Do I need this thing I heard about called a private header?*    
-  **A:** Those are only needed for flashcarts, not CIA installed games.
 
 + <a name="faq_homebrew" />**Q:** *Can I run awesome homebrew and emulators with this?*    
   **A:** Yes! Custom Firmware not only enables the Homebrew Launcher, but it also will give you hacks on all versions, which means you keep it forever, even with updates.

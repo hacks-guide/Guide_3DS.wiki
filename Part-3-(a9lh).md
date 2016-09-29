@@ -27,9 +27,12 @@ During this process, we also setup programs such as the following:
 
 * <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">`data_input_v2.zip`</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">`aeskeydb.bin`</a> ([mirror](https://mega.nz/#!gkNADb7S!5SJsgqOUZzRtZ1H8o8tipRQttwq_UNcVxa-hr7CROjM)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRW9ycGtrbEN6aWc))
+* The release of SafeA9LHInstaller corresponding to your device:
+  + New 3DS Compatible [Release](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.5)
+  + Old 3DS or 2DS Compatible [Release](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
 * The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest) *(noscreeninit)*   
 * The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases/latest)
-* The v2.0.3 release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
+* The release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
 * The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases/latest)
 * The latest release of [Hourglass9](https://github.com/d0k3/Hourglass9/releases/latest)
@@ -47,15 +50,15 @@ During this process, we also setup programs such as the following:
 4. **Delete the `a9lh` folder from the root of your SD card if it exists**
 3. Delete the `3ds` folder from the root of your SD card if it exists
 4. **Copy _the contents of_ the `starter` folder in `starter.zip` to the root of your SD card**
-    + This will include a brand new `3ds` folder to replace the one you just deleted
+  + This will include a brand new `3ds` folder to replace the one you just deleted
+5. **Copy the contents of the SafeA9LHInstaller zip to the root of your SD card**
 5. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card. If you do not have this backup, keep reading, there are instructions in Section IV for you to follow.
 6. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
 7. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
-8. Copy `arm11.bin` and `arm9.bin` from the SafeA9LHInstaller zip to the root of your SD card
 9. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the `/cias/` folder on your SD card
 10. Copy `lumaupdater.cia` from the Luma3DS Updater zip to the `/cias/` folder on your SD card
 11. Copy `FBI.cia` from the FBI zip to the `/cias/` folder on your SD card
-12. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
+12. **Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card, overwrite existing files**
 13. Create a folder named `luma` on the root of your SD card
 14. Create a folder named `payloads` in the `luma` folder on your SD card
 15. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
@@ -64,15 +67,25 @@ During this process, we also setup programs such as the following:
 
 ##### Section II - Installing arm9loaderhax
 
-1. Reinsert your SD card into your 2.1.0 3DS
-2. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
-    + If you get an error, [follow this troubleshooting guide](Troubleshooting#ts_browser)
-    + If you get a glitched screen, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh_screen)
-3. Press (Select) to Full Install
-4. The installer will now install arm9loaderhax on your device (this is very fast)
-5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" on *New 3DS* is normal (*New 3DS* Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
-6. Shut down your console, hold the power button until it turns off if necessary
-7. Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card into your 2.1.0 3DS
+1. Reinsert your SD card into your 3DS
+2. Do the steps for installing arm9loaderhax on your device:
+  + Old 3DS
+    + You should be on 2.1.0
+    + Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
+        + If you get an error, [follow this troubleshooting guide](Troubleshooting#ts_browser)
+        + If you get a glitched screen, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh_screen)
+    + Press (Select) to Full Install
+    + The installer will now install arm9loaderhax on your device (this is very fast)
+    + Shut down your console, hold the power button until it turns off if necessary
+    + Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card into your 3DS
+  + New 3DS
+    + Get into the homebrew launcher through the entrypoint of your choice
+    + Launch SafeA9LHInstaller
+        + If you get a glitched screen, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh_screen)
+    + Press (Select) to Full Install
+    + The installer will now install arm9loaderhax on your device (this is very fast)
+    + Shut down your console, hold the power button until it turns off if necessary
+    + Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card into your 3DS
 
 ##### Section III - Configuring Luma3DS
 
@@ -86,22 +99,21 @@ During this process, we also setup programs such as the following:
     + **"Show NAND or user string in System Settings"**
     + **"Show GBA boot screen in patched AGB_FIRM"**
         + This may cause crashes for some injected GBA Virtual Consoles
-        + If some games do not work properly, disable this option and try again 
+        + If some games do not work properly, disable this option and try again
 3. If you are using a **New 3DS**, you should *also* enable the following:
     + **"New 3DS CPU" to "Clock+L2(x)"**
         + This will increase the framerate of many games, but may cause instability in others
         + If some games do not work properly, disable this option and try again
 4. Press Start to save and reboot
     + If it freezes, hold the power button until it shuts down, then continue with the instructions
-5. For now, booting to a black screen or the message "An old unsupported NAND has been detected" on *New 3DS* is normal (*New 3DS* Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
 
 ##### Section IV - Restoring the System
 
 **If, before following this guide, you already had an EmuNAND or RedNAND setup and would like to move the contents of your previous EmuNAND or RedNAND to your new SysNAND CFW, now is the time to [follow Move RedNAND](Move-RedNAND).**
 
-**If you are on Old 3DS and do not have any usable NAND backups, you can just Update your CFW SysNAND to the latest version with the System Settings. Yes this is safe.**
+**If you are on Old 3DS or 2DS and do not have any usable NAND backups, you can just Update your CFW SysNAND to the latest version with the System Settings. Yes this is safe.**
 
-**If you are on New 3DS _(or Old 3DS if the update doesn't work)_ and do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer)**
+**If you are on New 3DS _(or Old 3DS or 2DS if the update doesn't work)_ and do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer)**
 
 1. Open Hourglass9 from arm9loaderhax by holding Start on boot
 2. Go to "SysNAND Backup/Restore..."
@@ -118,7 +130,7 @@ During this process, we also setup programs such as the following:
 7. If you started Part 1 with a firmware between 4.0.0 and 4.5.0, make sure you have copied the following `firmware.bin` file to `/luma/`
     + Old 3DS: [`firmware.bin`](https://plailect.github.io/Guide/o3ds_firmware.torrent) ([mirror](https://mega.nz/#!x10nBDYD!1vtMEQw_1R5-1ezzETAqJGoSVXtROldh-809RE9-zR4)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDeU1NbWtlUURLWGs))
 8. Reinsert your SD card into your 3DS
-9. Your device should now be able to boot properly once more
+9. Your device should now be able to boot properly
     + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
 1. Update your 3DS by going to System Settings, then "Other Settings", then going all the way to the right and using "System Update"
     + **Yes this is safe, stop asking about it.**
@@ -157,6 +169,8 @@ During this process, we also setup programs such as the following:
 15. Press (Start) on the main menu to reboot!
 16. **If DSi / DS functionality has broken (such as DS carts or DSiWare no longer working), [follow this troubleshooting guide](Troubleshooting#twl_broken)**
 
+___
+
 You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing (A). *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
 
 You will no longer be able to boot without the SD card in, that is normal.    
@@ -164,7 +178,7 @@ You will now boot a Custom Firmware based SysNAND by default.
 You can now hold (Select) on boot to launch the Luma3DS configuration menu.    
 You can now hold (Start) on boot to launch Hourglass9, an arm9loaderhax safe multipurpose NAND and cartridge tool.     
 
-You can update your arm9loaderhax installation in the future by following the instructions on the [Updating arm9loaderhax](Updating-arm9loaderhax/) page.
+You can update your arm9loaderhax installation in the future by following the instructions on the [Updating a9lh](Updating-a9lh) page.
 
 To use [NTR CFW](https://github.com/44670/BootNTR/), get `ntr.bin` from the appropriate zip on [this](https://github.com/44670/BootNTR/releases) page and copy it to the root of your SD card, then install `BootNTR.cia` from [this](https://github.com/astronautlevel2/BootNTR/releases/latest) page.
 

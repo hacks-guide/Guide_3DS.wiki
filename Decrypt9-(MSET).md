@@ -21,4 +21,4 @@ If you have already hacked your 3DS before and have a RedNAND based CFW setup, t
 8. Reboot the system, then go to System Settings, then "Other Settings", then "Profile", then "Nintendo DS Profile"
 9. If the exploit was successful, you will have booted into Decrypt9
 
-You can now continue from [Part 2 - 2.1.0 ctrtransfer](Part-2-(2.1.0-ctrtransfer)).
+Continue from [Part 2 - 2.1.0](Part-2-(2.1.0)).

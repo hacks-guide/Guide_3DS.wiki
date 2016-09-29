@@ -7,7 +7,7 @@ Note that the terms EmuNAND and RedNAND refer to slightly different implementati
 #### What you need
 
 * An existing EmuNAND or RedNAND
-* Have completed [Part 3 - arm9loaderhax](Part-3-(arm9loaderhax)) up to the beginning of [Section IV - Restoring the System](Part-3-(arm9loaderhax)#section-iv---restoring-the-system)
+* Have completed [Part 3 - a9lh](Part-3-(a9lh)) up to the beginning of [Section IV - Restoring the System](Part-3-(a9lh)#section-iv---restoring-the-system)
 * The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases/latest)
 
 #### Instructions
@@ -31,4 +31,4 @@ Note that the terms EmuNAND and RedNAND refer to slightly different implementati
 18. Reinsert your SD card into your 3DS and boot
 19. If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_down)
 
-Continue from [Part 3 - arm9loaderhax - Section V - Injecting FBI](Part-3-(arm9loaderhax)#section-v---removing-rednand-from-your-sd)
+Continue from [Part 3 - a9lh - Section V - Injecting FBI](Part-3-(a9lh)#section-v---removing-rednand-from-your-sd)

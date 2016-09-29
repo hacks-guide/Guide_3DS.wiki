@@ -77,11 +77,19 @@
         + **Requires**: Either a powersaves or another 3DS which already has the Homebrew Launcher
         + **System Versions**: 9.0.0-X up to and including 11.1.0-X
 
-### All versions above 9.2.0 should continue to [9.2.0 Downgrade](9.2.0-Downgrade).
+#### All versions above 9.2.0 should continue to [9.2.0 Downgrade](9.2.0-Downgrade).
+
+#### Versions between 9.0.0 and 9.2.0 should do the following:
 
 ___
 
-### If you are between 9.0.0 and 9.2.0, do the following:
+#### New 3DS:
+
+Continue to [Part 3 - a9lh](Part-3-(a9lh)).
+
+___
+
+#### Old 3DS:
 
 #### What you need
 
@@ -98,4 +106,4 @@ ___
 3. Open Decrypt9WIP **(This can sometimes take a few tries)**
     + If you cannot launch Decrypt9WIP after many tries, you most likely have a partial downgrade and should redo Section II
 
-You can now continue to [Part 2 - 2.1.0 ctrtransfer](Part-2-(2.1.0-ctrtransfer)).
+Continue to [Part 2 - 2.1.0](Part-2-(2.1.0)).

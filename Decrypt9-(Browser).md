@@ -19,4 +19,4 @@ If you have already hacked your 3DS before and have a RedNAND based CFW setup, t
     + If you get an error, [follow this troubleshooting guide](Troubleshooting#ts_browser)
 5. If the exploit was successful, you will have booted into Decrypt9
 
-You can now continue from [Part 2 - 2.1.0 ctrtransfer](Part-2-(2.1.0-ctrtransfer)).
+Continue from [Part 2 - 2.1.0](Part-2-(2.1.0)).

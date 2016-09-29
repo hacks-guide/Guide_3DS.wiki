@@ -10,8 +10,8 @@ This guide will assume the CFW 3DS is running arm9loaderhax and was setup with t
 
 This exploit requires you to [System Transfer](http://en-americas-support.nintendo.com/app/answers/detail/a_id/13996/) from a CFW 3DS to a stock 3DS as part of the steps. System Transfers will work in the following directions *only*:
   + New 3DS -> New 3DS
-  + Old 3DS -> Old 3DS
-  + Old 3DS -> New 3DS
+  + Old 3DS or 2DS -> Old 3DS or 2DS
+  + Old 3DS or 2DS -> New 3DS
 
 **3DS #1's NNID will be stuck on 3DS #2 unless you either system transfer back or call Nintendo! (details in the instructions)**
 
@@ -211,7 +211,7 @@ System Transfers can only be performed once a week.
   + If your game does not have the hacked save file installed, [follow this troubleshooting guide](Troubleshooting#ts_dsiware)
 5. Use dgTool to backup **3DS #2**'s firmware
   + New 3DS: select "Dump F0F1_N3DS.bin"
-  + Old 3DS: select "Dump F0F1_O3DS.bin"
+  + Old 3DS or 2DS: select "Dump F0F1_O3DS.bin"
 6. Make note of the firmware backup's location
 7. Exit dgTool
 8. Put your SD card in your computer, then copy `F0F1_N3DS.bin` or `F0F1_O3DS.bin` (depending on your device) to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong
@@ -240,8 +240,8 @@ System Transfers can only be performed once a week.
 
 **3DS #2**'s version number will *not* have changed in the settings.
 
-You can now continue from either [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)) or [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), depending on what the [Part 1 - Decrypt9](Part-1-(Decrypt9)) chart specified for **3DS #2**'s version.
+Continue from [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser)).
 
-**If _3DS #2_ was on 11.1.0 and you did the steelhax steps, you can use it as an entrypoint when you do [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))**
+**If _3DS #2_ was on 11.1.0 and you did the steelhax steps, you can use it as an entrypoint when you do [Homebrew Launcher (No Browser)](Homebrew-Launcher-(No-Browser))**.
 
-If, once transfered, steelhax only crashes to a black screen on **3DS #2**, [follow this troubleshooting guide](Troubleshooting#ts_steelhax)
+If, once transfered, steelhax only crashes to a black screen on **3DS #2**, [follow this troubleshooting guide](Troubleshooting#ts_steelhax).

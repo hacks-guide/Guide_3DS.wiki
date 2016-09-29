@@ -7,12 +7,12 @@
 [Device Info](Device-Info)    
 
 
-[Part 1 - Decrypt9](Part-1-(Decrypt9))      
-[Part 2 - 2.1.0 ctrtransfer](Part-2-(2.1.0-ctrtransfer))    
-[Part 3 - arm9loaderhax](Part-3-(arm9loaderhax))     
+[Part 1 - arm9](Part-1-(arm9))      
+[Part 2 - 2.1.0](Part-2-(2.1.0))    
+[Part 3 - a9lh](Part-3-(a9lh))     
 
+[Updating a9lh](Updating-a9lh)    
 [Region Changing](Region-Changing)     
-[Updating arm9loaderhax](Updating-arm9loaderhax/)    
 
 [Donations](Donations)    
 [Credits](Credits)    
