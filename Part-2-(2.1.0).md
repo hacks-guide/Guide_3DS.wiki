@@ -31,7 +31,8 @@ You should be in Decrypt9 for these steps. If you are not in Decrypt9, follow [P
 6. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
      + If you don't have enough space and this is skipped, just continue with the instructions; Part 3 accounts for this possibility
 7. Allow the transfer process to proceed automatically, this may take some time
-8. Once the transfer is complete, press (Select) to eject your SD card
+8. Once the transfer is complete, press (B) to go back
+9. Press (Select) to eject your SD card
 9. Delete the 2.1.0 ctrtransfer image `.bin` and `.bin.sha` from the `/files9/` folder on your SD card
 10. Leave your SD card out of your 3DS
 11. Press (Start) to reboot with no SD card inserted
