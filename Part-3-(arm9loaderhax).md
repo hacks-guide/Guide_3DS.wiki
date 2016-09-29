@@ -29,7 +29,7 @@ During this process, we also setup programs such as the following:
 * <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">`aeskeydb.bin`</a> ([mirror](https://mega.nz/#!gkNADb7S!5SJsgqOUZzRtZ1H8o8tipRQttwq_UNcVxa-hr7CROjM)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRW9ycGtrbEN6aWc))
 * The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest) *(noscreeninit)*   
 * The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases/latest)
-* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/latest)
+* The v2.0.3 release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
 * The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases/latest)
 * The latest release of [Hourglass9](https://github.com/d0k3/Hourglass9/releases/latest)
