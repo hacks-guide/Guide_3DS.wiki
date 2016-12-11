@@ -1,0 +1,1 @@
+### This guide has moved to https://3ds.guide
